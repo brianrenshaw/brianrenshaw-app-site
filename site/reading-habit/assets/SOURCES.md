@@ -1,15 +1,23 @@
 # Reading Habit website assets
 
-Updated October 19, 2026 for the submitted 1.0.1 (12) release.
+Updated November 29, 2026 for 1.0.2 (14), which is waiting for App Review. 1.0.1 is the public App Store version until Apple releases it.
 
-The `v1-0-1-*.webp` images are genuine, unretouched simulator screenshots from the Reading Habit app in `../book-tracker`. They were captured on dedicated iPhone 17 Pro and iPad Pro 13-inch simulators with isolated sample books and CloudKit disabled. `AppStoreScreenshots.testStoreScreenshots` passed on both devices. Files preserve the source dimensions and decoded RGB pixels using lossless WebP. Exact source paths, dimensions, and hashes are recorded in `screenshots-v1-0-1.json`.
+## Screenshots
 
-The landing page shows Journal, Stats, Library, book detail, and recommendations. The guide uses the new iPad Stats image. Captions identify these as previews while 1.0.1 awaits App Review. Version 1.0 remains the public App Store download at publication time. Do not describe submission as public availability.
+The `v1-0-2-*.webp` images are genuine, unretouched simulator screenshots of Reading Habit 1.0.2 (14), from the app project at `/Users/brianrenshaw/Projects/apps/reading-habit`. `AppStoreScreenshots.testStoreScreenshots` ran on two simulators created only for this capture: "RH Shots iPhone 18 Pro" and "RH Shots iPad Pro 13" (iOS 27.0). The runs used the store sample library (`--store-library`), with CloudKit off and the status bar fixed at 9:41. Both runs passed. The test now also captures Add Book (`6-search`), with live Google Books results for "Gilead Marilynne Robinson".
 
-`social-v1-0-1.png` is the submitted search-results marketing artwork from `book-tracker/marketing/app-store/search.png`, 1920 × 1280. It was generated from a real Journal reference, with the app's serif type, paper background, rules, and dated gold checks. It is an illustration used for link previews, not an unretouched screenshot. Generation provenance is in the app's `marketing/app-store/README.md`.
+Files keep the source dimensions and decoded RGB pixels as lossless WebP; every conversion was checked pixel for pixel. Source paths, dimensions, and hashes are in `screenshots-v1-0-2.json`. The raw PNGs are in the app project's `build/appstore14/shots/`.
 
-Existing image URLs are retained for compatibility. The native gold R icon and product promise are unchanged, so the portfolio card needs no update.
+The landing page shows Journal, Stats, Library, book detail, recommendations, and Add Book. The guide uses the iPad Stats and iPhone Add Book images.
 
-Validation: `scripts/check_site.py`; desktop and 390 × 844 mobile browser review; Library preview activation and guide anchor navigation. `21st search` returned HTTP 401, so the existing site primitives were reused. `21st review` covered the landing HTML and CSS; its 17 informational findings are the established local color tokens, with no automatic changes.
+## Social preview
 
-After Apple releases 1.0.1, verify its public availability and remove the preview labels and pending-review wording from the landing page, guide, and support page together.
+`social-v1-0-2.png` (1920 × 1280) is a composed marketing image, not a screenshot. It sets the app icon and the site headline in SF Pro on the app's paper color, beside the iPhone Add Book and Journal captures listed above. It replaces `social-v1-0-1.png`, which showed the retired serif design.
+
+## Older assets
+
+The `v1-0-1-*`, `screen-*`, and `stats-ipad` images and `social-v1-0-1.png` are no longer used by these pages. They stay at their URLs so existing links and cached previews keep working.
+
+## When 1.0.2 is released
+
+Check the public version with `https://itunes.apple.com/lookup?id=6809740339`. Then remove the "waiting for App Review" wording from the landing page's Availability section, the guide's intro note and sidebar, and the support page, all together.

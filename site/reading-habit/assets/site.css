@@ -1,19 +1,8 @@
-@font-face{font-family:"Cormorant Garamond";src:url("fonts/cormorant-garamond.woff2") format("woff2");font-weight:300 700;font-display:swap}@font-face{font-family:Lora;src:url("fonts/lora.woff2") format("woff2");font-weight:400 700;font-display:swap}@font-face{font-family:Lora;src:url("fonts/lora-italic.woff2") format("woff2");font-weight:400 700;font-style:italic;font-display:swap}
-/* Reading Habit — homepage styles
-   Classical direction: paper ground, ink text, gold as stroke, hairlines for structure.
-   No JavaScript, no build step. Linked only from index.html; guide/ still uses styles.css
-   until the guide is redesigned to match.
-
-   FONTS: Cormorant Garamond + Lora, self-hosted per the repo's no-external-dependency rule.
-   Download the woff2 files (both are OFL-licensed, from fonts.google.com) into
-   assets/fonts/ with the filenames below. Until they exist the stacks fall back to
-   Georgia, so nothing breaks. */
-
-
-
-
-
-
+/* Reading Habit — site styles
+   Follows the app's November 2026 design: warm paper, ink and gold, scalable system
+   type, sentence-case labels, spacing and soft inset surfaces instead of hairlines,
+   and soft-filled actions. Shared by the landing page, guide, support and privacy.
+   No JavaScript, no build step, no web fonts. */
 
 :root{
   --paper:#f3f2f2;
@@ -28,8 +17,12 @@
   --gold-text:#7d5411;     /* gold at body sizes — clears 4.5:1 on paper */
   --rule:rgba(32,31,29,.2);
   --rule-soft:rgba(32,31,29,.12);
-  --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
-  --body:"Lora",Georgia,"Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --display:-apple-system,BlinkMacSystemFont,"SF Pro Display",system-ui,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --serif:var(--display);
+  --body:var(--sans);
+  --radius:14px;
+  --gold-soft:rgba(182,130,53,.13);
   --gutter:28px;
   --measure:1120px;
 }
@@ -58,46 +51,44 @@ a:hover{color:var(--gold)}
 .skip-link:focus{left:8px;top:8px}
 
 .container{max-width:var(--measure);margin:0 auto;padding-left:var(--gutter);padding-right:var(--gutter)}
-.rule{height:1px;border:0;background:var(--rule);margin:0}
+.rule{height:0;border:0;background:none;margin:0}
 
 /* Kickers and headings */
 .eyebrow{
-  font-family:var(--serif);font-weight:600;font-size:11px;
-  letter-spacing:.19em;text-transform:uppercase;color:var(--gold-text);
-  margin:0;font-variant-numeric:tabular-nums;
+  font-family:var(--sans);font-weight:600;font-size:14px;
+  color:var(--gold-text);margin:0;font-variant-numeric:tabular-nums;
 }
 .eyebrow--muted{color:var(--ink-60)}
-h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0;text-wrap:balance}
-h1{font-size:clamp(42px,6.2vw,68px);line-height:1.02;letter-spacing:-.012em}
-h2{font-size:clamp(30px,4.2vw,44px);line-height:1.06}
-h3{font-size:25px;line-height:1.12}
+h1,h2,h3{font-family:var(--display);font-weight:700;margin:0;text-wrap:balance;letter-spacing:-.02em}
+h1{font-size:clamp(40px,5.8vw,62px);line-height:1.05}
+h2{font-size:clamp(28px,3.8vw,40px);line-height:1.1}
+h3{font-size:21px;line-height:1.2;font-weight:600;letter-spacing:-.01em}
 p{margin:0;text-wrap:pretty}
 .lead{font-size:19px;line-height:1.5;max-width:34ch}
-.prose{font-size:14.5px;line-height:1.68;color:var(--ink-70);max-width:46ch}
-.prose--justify{text-align:justify}
+.prose{font-size:16px;line-height:1.6;color:var(--ink-70);max-width:46ch}
+.prose--justify{text-align:left}
 
 /* Actions */
 .button{
   display:inline-flex;align-items:center;gap:9px;
-  min-height:48px;padding:0 20px;
-  border:1px solid var(--gold);color:var(--gold-text);
-  font-family:var(--serif);font-weight:600;font-size:15px;
-  letter-spacing:.08em;text-transform:uppercase;
+  min-height:48px;padding:0 22px;border-radius:12px;
+  background:var(--gold-soft);color:var(--gold-text);
+  font-family:var(--sans);font-weight:600;font-size:16px;
 }
-.button:hover{background:rgba(182,130,53,.08);color:var(--gold-text)}
-.button:active{background:rgba(182,130,53,.16)}
-.text-link{font-size:13.5px;border-bottom:1px solid rgba(182,130,53,.5);padding-bottom:1px}
-.text-link:hover{border-bottom-color:var(--gold)}
+.button:hover{background:rgba(182,130,53,.2);color:var(--gold-text)}
+.button:active{background:rgba(182,130,53,.26)}
+.text-link{font-size:15px;font-weight:500}
+.text-link:hover{text-decoration:underline;text-underline-offset:3px}
 
 /* Header */
-.site-header{border-bottom:1px solid var(--rule)}
+.site-header{border-bottom:0}
 .header-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:16px;padding-bottom:16px}
 .brand{display:flex;align-items:center;gap:11px;color:var(--ink)}
 .brand:hover{color:var(--ink)}
 .brand img{width:34px;height:34px;border-radius:8px}
-.brand span{font-family:var(--serif);font-size:21px}
+.brand span{font-family:var(--display);font-weight:600;font-size:18px;letter-spacing:-.01em}
 .site-header nav{display:flex;align-items:center;gap:22px}
-.site-header nav a{font-family:var(--serif);font-weight:600;font-size:12.5px;letter-spacing:.15em;text-transform:uppercase;color:var(--ink-60)}
+.site-header nav a{font-family:var(--sans);font-weight:500;font-size:15px;color:var(--ink-60)}
 .site-header nav a:hover,.site-header nav [aria-current="page"]{color:var(--gold-text)}
 
 /* Hero */
@@ -107,22 +98,17 @@ p{margin:0;text-wrap:pretty}
 .hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin-top:26px}
 .availability{
   display:flex;align-items:center;gap:9px;max-width:38ch;
-  margin-top:26px;padding-top:16px;border-top:1px solid var(--rule-soft);
-  font-size:12.5px;color:var(--ink-60);
+  margin-top:22px;font-size:14px;color:var(--ink-60);
 }
 .status-ring{width:9px;height:9px;flex:none;border:1.5px solid var(--gold);border-radius:50%}
 
 /* Principles band */
-.principles{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
-.principles .container{display:grid;grid-template-columns:1fr 1fr;padding-left:0;padding-right:0}
+.principles .container{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .principles span{
-  padding:13px 10px;text-align:center;
-  font-family:var(--serif);font-weight:600;font-size:12px;
-  letter-spacing:.14em;text-transform:uppercase;color:var(--ink-70);
-  border-top:1px solid var(--rule-soft);
+  padding:14px 12px;text-align:center;border-radius:var(--radius);
+  background:var(--paper-inset);box-shadow:inset 0 0 0 1px var(--rule-soft);
+  font-family:var(--sans);font-weight:600;font-size:14px;color:var(--ink-70);
 }
-.principles span:nth-child(-n+2){border-top:0}
-.principles span:nth-child(even){border-left:1px solid var(--rule-soft)}
 
 /* Sections */
 .section{padding-top:64px}
@@ -132,7 +118,8 @@ p{margin:0;text-wrap:pretty}
 .feature-grid{display:grid;grid-template-columns:1fr;gap:32px;padding-top:28px}
 .feature-grid h3{margin:8px 0}
 .feature-grid p{margin-bottom:12px}
-.feature-number{font-family:var(--serif);font-weight:600;font-size:10.5px;letter-spacing:.19em;text-transform:uppercase;color:var(--gold-text);font-variant-numeric:tabular-nums}
+.feature-grid article{padding:24px;border-radius:var(--radius);background:var(--paper-inset);box-shadow:inset 0 0 0 1px var(--rule-soft)}
+.feature-number{font-family:var(--sans);font-weight:600;font-size:13px;color:var(--gold-text);font-variant-numeric:tabular-nums}
 
 .split{display:grid;grid-template-columns:1fr;gap:44px;align-items:center;padding-top:44px}
 .split h2{margin:12px 0 16px;max-width:20ch}
@@ -140,35 +127,35 @@ p{margin:0;text-wrap:pretty}
 .split .prose{margin-bottom:12px}
 
 /* Rhythm list */
-.rhythm{border-top:1px solid var(--rule);margin-top:22px}
-.rhythm article{padding:14px 0;border-bottom:1px solid var(--rule-soft)}
-.rhythm h3{font-weight:600;font-size:17px;margin-bottom:5px}
-.rhythm p{font-size:14px;line-height:1.62;color:var(--ink-70)}
+.rhythm{display:grid;gap:10px;margin-top:22px}
+.rhythm article{padding:16px 18px;border-radius:var(--radius);background:var(--paper-inset);box-shadow:inset 0 0 0 1px var(--rule-soft)}
+.rhythm h3{font-weight:600;font-size:17px;margin-bottom:4px}
+.rhythm p{font-size:15px;line-height:1.55;color:var(--ink-70)}
 
 /* Keep / callout / note */
 .two-col{display:grid;grid-template-columns:1fr;gap:32px;align-items:start;padding-top:34px}
-.callout{border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);margin-top:56px;padding:34px 0;display:grid;grid-template-columns:1fr;gap:24px;align-items:center}
+.callout{border-radius:20px;background:var(--mat);margin-top:64px;padding:32px clamp(22px,4vw,40px);display:grid;grid-template-columns:1fr;gap:24px;align-items:center}
 .callout h2{margin:12px 0 10px;max-width:22ch}
 .release-note{display:grid;grid-template-columns:1fr;gap:14px;padding-top:40px;padding-bottom:56px}
 .release-note h2{font-weight:600;font-size:16px}
-.release-note p{font-size:13.5px;line-height:1.68;color:var(--ink-60);text-align:justify;max-width:76ch}
+.release-note p{font-size:15px;line-height:1.6;color:var(--ink-60);max-width:76ch}
 
 /* Footer */
-.site-footer{border-top:1px solid var(--rule)}
+.site-footer{border-top:0}
 .footer-inner{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding-top:22px;padding-bottom:22px}
 .footer-inner p{font-size:13px;color:var(--ink-60)}
-.footer-inner p b{font-family:var(--serif);font-weight:400;font-size:15px;color:var(--ink)}
+.footer-inner p b{font-weight:600;font-size:15px;color:var(--ink)}
 .footer-inner nav{display:flex;flex-wrap:wrap;gap:20px}
 .footer-inner nav a{font-size:13px}
 
 /* ───────────────────────────────────────────────────────────────────────────
    Device figures.
-   Real captures from the submitted 1.0.1 (12) app, taken on a dedicated
-   iPhone 17 Pro simulator with an isolated sample library. The frame is drawn here; the
+   Real captures from Reading Habit 1.0.2 (14), taken on a dedicated
+   iPhone 18 Pro simulator with an isolated sample library. The frame is drawn here; the
    status bar belongs to the screenshot.
    ─────────────────────────────────────────────────────────────────────────── */
 .figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:13px}
-.figure figcaption{font-size:12px;line-height:1.5;color:var(--ink-60);text-align:center}
+.figure figcaption{font-size:13.5px;line-height:1.5;color:var(--ink-60);text-align:center}
 .figure figcaption em{font-style:italic}
 .device{
   width:100%;max-width:334px;
@@ -178,11 +165,20 @@ p{margin:0;text-wrap:pretty}
 .device--sm{max-width:300px;border-radius:44px}
 .device img{display:block;width:100%;height:auto}
 
+/* Guide and policy pages */
+.app-reading-habit .guide-content figure{margin:28px 0}
+.app-reading-habit .guide-screenshot{display:block;width:100%;border-radius:18px;box-shadow:0 0 0 1px var(--rule-soft),0 18px 40px -28px rgba(32,31,29,.45)}
+.app-reading-habit .guide-screenshot--phone{max-width:300px;border-radius:34px}
+.app-reading-habit .guide-content figcaption{margin-top:10px;font-size:14px;line-height:1.5;color:var(--ink-60)}
+.app-reading-habit .note{border-left:0;border-radius:var(--radius);background:var(--paper-inset);box-shadow:inset 0 0 0 1px var(--rule-soft)}
+.app-reading-habit .chapter-number{font-size:14px;font-weight:600}
+.app-reading-habit .guide-content section{border-bottom:0}
+.app-reading-habit .guide-content h2,.app-reading-habit .guide-content h3{letter-spacing:-.015em}
+.app-reading-habit table{border-collapse:collapse;width:100%}
+.app-reading-habit th,.app-reading-habit td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--rule-soft)}
+
 @media (min-width:640px){
   .principles .container{grid-template-columns:repeat(4,1fr)}
-  .principles span{border-top:0}
-  .principles span:nth-child(even){border-left:1px solid var(--rule-soft)}
-  .principles span:nth-child(3),.principles span:nth-child(4){border-left:1px solid var(--rule-soft)}
   .release-note{grid-template-columns:180px 1fr;gap:32px}
 }
 @media (min-width:900px){

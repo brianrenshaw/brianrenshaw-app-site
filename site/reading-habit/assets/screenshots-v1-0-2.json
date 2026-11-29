@@ -1,0 +1,56 @@
+{
+  "version": "1.0.2 (14)",
+  "captured": "2026-11-29",
+  "status": "Submitted for App Review (Waiting for Review); 1.0.1 is the public App Store version",
+  "images": [
+    {
+      "file": "v1-0-2-phone-journal.webp",
+      "source": "/Users/brianrenshaw/Projects/apps/reading-habit/build/appstore14/shots/phone/1-journal.png",
+      "width": 1206,
+      "height": 2622,
+      "sha256": "82a8b71fa8f8a90cd50acdf14d14cd8d7f9e6eb2b687302fed47d917cd04ea2b"
+    },
+    {
+      "file": "v1-0-2-phone-book.webp",
+      "source": "/Users/brianrenshaw/Projects/apps/reading-habit/build/appstore14/shots/phone/2-book.png",
+      "width": 1206,
+      "height": 2622,
+      "sha256": "06a2220582acac2af5ebe396bead59924de9cf34f2b045e229b751704256ab0a"
+    },
+    {
+      "file": "v1-0-2-phone-stats.webp",
+      "source": "/Users/brianrenshaw/Projects/apps/reading-habit/build/appstore14/shots/phone/3-stats.png",
+      "width": 1206,
+      "height": 2622,
+      "sha256": "177b1c9741595cc81623c59bfda7487d88183884a7553b2b890137378faa4538"
+    },
+    {
+      "file": "v1-0-2-phone-recommendations.webp",
+      "source": "/Users/brianrenshaw/Projects/apps/reading-habit/build/appstore14/shots/phone/4-recommendations.png",
+      "width": 1206,
+      "height": 2622,
+      "sha256": "42c2054385d65e47bff608b7c94b13ad89326b51b4ab521d0e4b3a542e027f9f"
+    },
+    {
+      "file": "v1-0-2-phone-library.webp",
+      "source": "/Users/brianrenshaw/Projects/apps/reading-habit/build/appstore14/shots/phone/5-library.png",
+      "width": 1206,
+      "height": 2622,
+      "sha256": "6e4c48e2687b1dd7757c28b78b53d396adebc49c6b2aaadf314d95ef128a0454"
+    },
+    {
+      "file": "v1-0-2-phone-search.webp",
+      "source": "/Users/brianrenshaw/Projects/apps/reading-habit/build/appstore14/shots/phone/6-search.png",
+      "width": 1206,
+      "height": 2622,
+      "sha256": "a46503791322adf6b473653d2a55dc7a97d0bb6595f3f89b17b7e598be782fb5"
+    },
+    {
+      "file": "v1-0-2-ipad-stats.webp",
+      "source": "/Users/brianrenshaw/Projects/apps/reading-habit/build/appstore14/shots/ipad/3-stats.png",
+      "width": 2064,
+      "height": 2752,
+      "sha256": "a81144e0241a432905375c624290da0283e2e34537ad01b1578639445f0754d3"
+    }
+  ]
+}
