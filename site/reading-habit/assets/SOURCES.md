@@ -1,6 +1,6 @@
 # Reading Habit website assets
 
-Updated November 29, 2026 for 1.0.2 (14), which is waiting for App Review. 1.0.1 is the public App Store version until Apple releases it.
+Updated November 29, 2026 for 1.0.2 (14), which is the public App Store version.
 
 ## Screenshots
 
