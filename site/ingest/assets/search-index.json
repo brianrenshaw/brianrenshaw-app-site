@@ -999,7 +999,7 @@
     "type": "section",
     "title": "Resume work after reconnecting a drive",
     "url": "/ingest/support/drive-recovery/",
-    "keywords": " Reconnect and reopen the same source  Connect the original drive, confirm it appears in Finder, and reopen its photo folder in Ingest. Ingest 0.9.9 preserves tags, ratings, and Organize drafts across disconnects and reconnects using the drive and file identity. A different drive with the same name is not treated as the original.  Resume an Organize draft  Open  File → Organize…  for the folder. A saved draft can resume even if the drive’s mount path changed. Check the operation, destination, and proposed paths before applying. Ingest validates file and destination identity; if it reports a ch",
+    "keywords": " Reconnect and reopen the same source  Connect the original drive, confirm it appears in Finder, and reopen its photo folder in Ingest. Ingest preserves tags, ratings, and Organize drafts across disconnects and reconnects using the drive and file identity. A different drive with the same name is not treated as the original.  Resume an Organize draft  Open  File → Organize…  for the folder. A saved draft can resume even if the drive’s mount path changed. Check the operation, destination, and proposed paths before applying. Ingest validates file and destination identity; if it reports a changed ",
     "hint": "Support"
   }
 ]
