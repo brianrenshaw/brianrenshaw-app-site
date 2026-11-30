@@ -542,7 +542,7 @@ Use a restaurant tour, not a bar crawl, for the group outing example.
 
 ## Valet Notes (October 22, 2026)
 
-Added at Brian's request at `/valetnotes/`, following the Decks layout with iPhone, iPad, and Mac screenshots in device frames. Native source is the sibling `top-drawer` project. The homepage card is 04, after Nearabout, because both are TestFlight apps for iPhone, iPad, and Mac. With ten regular cards in "More projects," Spreadsheet Tools keeps spanning both columns.
+Added at Brian's request at `/valetnotes/`, following the Decks layout with iPhone, iPad, and Mac screenshots in device frames. App source is in the `valet-notes` project.
 
 **Audience:** People who write quick notes on iPhone, iPad, and Mac and file them later.
 
@@ -556,7 +556,7 @@ Added at Brian's request at `/valetnotes/`, following the Decks layout with iPho
 
 **Priorities, in order:** Quick writing in named, colored spaces. Sending a note to the app where it belongs, or archiving it. The Mac drawer. Then archiving, the share extension, widgets, and Shortcuts as short supporting details.
 
-**Factual boundaries:** The public TestFlight beta is open on iPhone and iPad; the build 22 Mac app awaits external beta approval on the same link. Send to Drafts and Send tasks archive the sent text only after the other app confirms the save; Apple Notes, Obsidian, and Quick Draft keep the note. Quick Draft needs Quick Draft Pro. Automatic archiving defaults to 14 days and can be 7, 30, or off. Do not promise sync speed: physical cross-device iCloud acceptance was still open in the app's `VALIDATION.md` on October 22, 2026. Do not describe the archive as a backup.
+**Factual boundaries:** Valet Notes is free to download on the App Store with a seven-day free trial and a one-time $9.99 USD unlock. The App Store offers the iPad app on compatible Macs. Present native Mac features as a preview until the native app ships. The iPhone and iPad TestFlight link is secondary. For one-off sends from Commands, Drafts and task sends archive the text after confirmation. One-off sends to Apple Notes, Obsidian, and Quick Draft keep the text in its space. Quick Draft needs Quick Draft Pro. Automatic archiving defaults to 14 days and can be 7, 30, or off. Do not promise sync speed: physical cross-device iCloud acceptance was still open in the app's `VALIDATION.md` on October 22, 2026. Do not describe the archive as a backup.
 
 
 **Use cases (Brian, October 22, 2026):** phone-call notes sent to Drafts, a running task inbox sent to a task manager at day's end, today's three things as a checklist, starting a longer piece, tracking project feedback, and collecting quotes from Safari. Position it as a companion to Drafts, Bear, Obsidian, iA Writer, and Ulysses: a place to start with a few dedicated spaces. Build 21 added Space Actions: each space sends to Drafts, Bear, Ulysses, iA Writer, Obsidian (including the daily note), its task app, or a Markdown folder, and Control–Option–Command–A runs them from any Mac app. Live Markdown hides syntax except where the cursor is. Say a send archives only after the app confirms the save; iA Writer sends are limited to 4,000 characters. The Safari quote capture is the iPhone and iPad share extension; the Mac has none.
