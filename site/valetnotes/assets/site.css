@@ -29,6 +29,9 @@ body.app-valetnotes{color-scheme:light;--bg:#f5f2ea;--ink:#292e29;--muted:#5c655
 
 .app-valetnotes .primary-action{display:inline-flex;align-items:center;min-height:48px;padding:13px 22px;border-radius:6px;background:var(--action);color:var(--action-ink);text-decoration:none;font-size:15px;font-weight:600}
 .app-valetnotes .primary-action:hover{opacity:.9}
+.app-valetnotes .app-store-badge{display:inline-block;line-height:0;border-radius:9px}
+.app-valetnotes .app-store-badge img{display:block;width:auto;height:54px}
+.app-valetnotes .app-store-badge:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
 .hero-actions{margin:30px 0 14px}
 .app-valetnotes .app-landing .availability{font-size:13px;line-height:1.6;margin:0;max-width:46ch}
 
