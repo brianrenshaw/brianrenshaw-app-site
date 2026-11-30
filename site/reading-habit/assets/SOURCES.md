@@ -1,6 +1,6 @@
 # Reading Habit website assets
 
-Updated November 29, 2026 for 1.0.2 (14), which is waiting for App Review. 1.0.1 is the public App Store version until Apple releases it.
+Updated November 29, 2026 for 1.0.2 (14). Apple released 1.0.2 on the App Store on November 30, 2026, and the pages no longer mention App Review.
 
 ## Screenshots
 
@@ -17,7 +17,3 @@ The landing page shows Journal, Stats, Library, book detail, recommendations, an
 ## Older assets
 
 The `v1-0-1-*`, `screen-*`, and `stats-ipad` images and `social-v1-0-1.png` are no longer used by these pages. They stay at their URLs so existing links and cached previews keep working.
-
-## When 1.0.2 is released
-
-Check the public version with `https://itunes.apple.com/lookup?id=6809740339`. Then remove the "waiting for App Review" wording from the landing page's Availability section, the guide's intro note and sidebar, and the support page, all together.
