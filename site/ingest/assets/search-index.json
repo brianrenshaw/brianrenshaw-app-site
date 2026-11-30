@@ -731,7 +731,7 @@
     "title": "After-import actions, Lightroom, and automation",
     "url": "/ingest/guide/actions/",
     "page": "Guide",
-    "keywords": " An action is a list of steps that opens files in an app, reveals them in Finder, sends them to Apple Photos, copies them elsewhere, or runs a Shortcut or script. In the workspace’s  After Import  section, add ordered actions and choose  Photos for this action  independently for each. For example, import All and open only Tagged copies in Lightroom. \n To hand off photos at any time, right-click them and choose  Open in Lightroom  or  Open in Lightroom Classic , also in the File menu and the command palette. Lightroom opens its Add Photos screen with them selected; ratings and labels are saved ",
+    "keywords": " An action is a list of steps that opens files in an app, reveals them in Finder, sends them to Apple Photos, copies them elsewhere, or runs a Shortcut or script. In the workspace’s  After Import  section, add ordered actions and set the  Photos  row independently for each. For example, import All and open only Tagged copies in Lightroom. \n To hand off photos at any time, right-click them and choose  Open in Lightroom  or  Open in Lightroom Classic , also in the File menu and the command palette. Lightroom opens its Add Photos screen with them selected; ratings and labels are saved first. Each",
     "hint": "Guide"
   },
   {
@@ -931,7 +931,7 @@
     "title": "Lightroom, a Shortcut, or an after-import action did not run",
     "url": "/ingest/support/action-problems/",
     "page": "Support",
-    "keywords": "  Check the completion details for skipped or failed actions.  Check each action’s Photos for this action scope. Importing All does not mean an action set to Tagged receives every file.  Confirm the chosen app, Shortcut, or script is available on this Mac, and review any permission prompt.  Retry unfinished actions from the result when offered. Successful actions are left alone.   Open an action in Settings → Actions and test it on a small disposable selection when appropriate. Opening files in an editor and importing them into that editor’s catalog are separate steps.  After-import workflow  ",
+    "keywords": "  Check the completion details for skipped or failed actions.  Check each action’s Photos row. Importing All does not mean an action set to Tagged Photos receives every file.  Confirm the chosen app, Shortcut, or script is available on this Mac, and review any permission prompt.  Retry unfinished actions from the result when offered. Successful actions are left alone.   Open an action in Settings → Actions and test it on a small disposable selection when appropriate. Opening files in an editor and importing them into that editor’s catalog are separate steps.  After-import workflow  ·  Automati",
     "hint": "Support"
   },
   {
