@@ -4,10 +4,10 @@
 @font-face{font-family:"iA Writer Duo";src:url("fonts/iAWriterDuoS-Regular.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap}
 @font-face{font-family:"iA Writer Duo";src:url("fonts/iAWriterDuoS-Bold.ttf") format("truetype");font-weight:700;font-style:normal;font-display:swap}
 
-body.app-valetnotes{color-scheme:light;--bg:#f5f2ea;--ink:#292e29;--muted:#5c655b;--line:#b9bbae;--action:#2c332e;--action-ink:#f5f2ea;
+body.app-valetnotes{color-scheme:light;--bg:#f5f2ea;--ink:#292e29;--muted:#5c655b;--line:#b9bbae;
 --space-1:#eee3cc;--space-2:#dde6d8;--space-3:#dce5ea;--space-4:#e9ddd6;--accent-1:#755b2f;--accent-2:#42604b;--accent-3:#3d6075;--accent-4:#80585d;--accent:var(--accent-2);
 --mono:"iA Writer Duo",ui-monospace,"SF Mono",Menlo,monospace;background:var(--bg);color:var(--ink)}
-@media(prefers-color-scheme:dark){body.app-valetnotes{color-scheme:dark;--bg:#202420;--ink:#f1eee5;--muted:#aeb5ac;--line:#535a52;--action:#f1eee5;--action-ink:#202420;
+@media(prefers-color-scheme:dark){body.app-valetnotes{color-scheme:dark;--bg:#202420;--ink:#f1eee5;--muted:#aeb5ac;--line:#535a52;
 --space-1:#302e26;--space-2:#26312b;--space-3:#263039;--space-4:#342b2d;--accent-1:#d1b781;--accent-2:#a1c1a4;--accent-3:#9fbfd3;--accent-4:#cfa7ab}}
 
 .app-valetnotes .family-header,.app-valetnotes .family-footer,.app-valetnotes .app-landing{max-width:1320px}
@@ -17,7 +17,6 @@ body.app-valetnotes{color-scheme:light;--bg:#f5f2ea;--ink:#292e29;--muted:#5c655
 .app-valetnotes a{color:var(--accent)}
 .app-valetnotes .family-header nav a,.app-valetnotes .family-footer nav a{color:var(--ink);text-decoration:none}
 .app-valetnotes .family-header nav a:hover,.app-valetnotes .family-footer nav a:hover{text-decoration:underline;text-underline-offset:4px}
-.app-valetnotes .family-header .nav-beta{padding:10px 16px;border:1px solid var(--ink);border-radius:6px}
 
 .app-valetnotes h1,.app-valetnotes h2,.app-valetnotes h3{font-family:var(--mono);font-weight:700;letter-spacing:-.03em;color:var(--ink)}
 .app-valetnotes h1{font-size:clamp(36px,4vw,58px);line-height:1.1;margin:0 0 26px;max-width:16ch}
@@ -27,8 +26,9 @@ body.app-valetnotes{color-scheme:light;--bg:#f5f2ea;--ink:#292e29;--muted:#5c655
 .app-valetnotes .eyebrow{font-family:var(--mono);font-weight:400;color:var(--muted);font-size:12px;letter-spacing:.08em;margin-bottom:18px}
 .app-valetnotes .app-landing .intro{font-size:19px;max-width:40ch}
 
-.app-valetnotes .primary-action{display:inline-flex;align-items:center;min-height:48px;padding:13px 22px;border-radius:6px;background:var(--action);color:var(--action-ink);text-decoration:none;font-size:15px;font-weight:600}
-.app-valetnotes .primary-action:hover{opacity:.9}
+.app-valetnotes .app-store-badge{display:inline-flex}
+.app-valetnotes .app-store-badge img{display:block}
+.app-valetnotes .app-store-badge:hover{opacity:.9}
 .hero-actions{margin:30px 0 14px}
 .app-valetnotes .app-landing .availability{font-size:13px;line-height:1.6;margin:0;max-width:46ch}
 
@@ -82,7 +82,7 @@ ol.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,m
 
 @media(max-width:1000px){.valet-hero{grid-template-columns:1fr 1.15fr;gap:24px}.details{grid-template-columns:repeat(2,minmax(0,1fr))}.mac-copy{gap:32px}}
 @media(max-width:760px){
-.app-valetnotes .family-header{flex-wrap:wrap;gap:12px}.app-valetnotes .family-header nav{gap:18px}.app-valetnotes .family-header nav a{font-size:13px}.app-valetnotes .family-header .nav-beta{padding:8px 12px}
+.app-valetnotes .family-header{flex-wrap:wrap;gap:12px}.app-valetnotes .family-header nav{gap:18px}.app-valetnotes .family-header nav a{font-size:13px}
 .valet-hero{grid-template-columns:1fr;padding:44px 0;gap:22px}.valet-hero>div:first-child{display:contents}.valet-hero h1,.valet-hero .eyebrow,.valet-hero .intro{margin:0}.hero-devices{grid-row:3;max-width:620px;margin:12px auto 18px}.hero-actions{margin:0 0 4px}
 .section{padding:52px 0}ol.steps{grid-template-columns:1fr;gap:14px;margin-top:28px}.capture-row{gap:12px;margin-top:36px}.capture-row figcaption{font-size:12px}.mac-copy{grid-template-columns:1fr;gap:0}}
 @media(max-width:480px){.app-valetnotes .family-header nav{width:100%;justify-content:space-between;gap:10px}.details{grid-template-columns:1fr;gap:22px}.capture-row figcaption{font-size:11px}}
