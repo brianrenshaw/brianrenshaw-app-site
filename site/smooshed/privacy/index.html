@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smooshed privacy</title>
+<meta name="description" content="How Smooshed handles your photos, which stay on your Mac, and what its update check sends.">
+<link rel="canonical" href="https://brianrenshaw.app/smooshed/privacy/">
+<meta property="og:title" content="Smooshed privacy">
+<meta property="og:description" content="Your photos stay on your Mac. Here is what the update check sends.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://brianrenshaw.app/smooshed/privacy/">
+<meta property="og:image" content="https://brianrenshaw.app/smooshed/assets/window.webp">
+<meta property="og:image:alt" content="Smooshed’s Mac window showing the Compress Photos button.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/app-icon.png" type="image/png">
+<link rel="stylesheet" href="../assets/site.css?v=5">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap"><nav aria-label="Site navigation"><a href="/smooshed/">← Smooshed</a><a href="/smooshed/releases/Smooshed-1.0.2.dmg" download>Download for Mac</a></nav></header>
+<main id="main">
+<div class="cover"><div class="wrap page-head">
+<h1>Smooshed privacy</h1>
+<p>Your photos stay on your Mac. Last updated November 30, 2026. Applies to Smooshed 1.0.2.</p>
+</div></div>
+<section id="photos" class="wrap detail" aria-labelledby="photos-heading">
+<h2 id="photos-heading">Your photos</h2>
+<p class="summary">Smooshed compresses photos on your Mac. It reads the JPEGs and folders you give it and writes the smaller copies to the folder you choose, or in place when Lightroom Classic or Finder hands it the files. Your photos and their metadata are never uploaded. Your settings are stored on your Mac.</p>
+</section>
+<section id="updates" class="real detail" aria-labelledby="updates-heading"><div class="wrap">
+<div><h2 id="updates-heading">Update checks</h2></div>
+<div><p>Smooshed uses Sparkle to check for updates. A check downloads the update feed at brianrenshaw.app/smooshed/appcast.xml, and installing an update downloads the new version from the same site. The site is hosted by Cloudflare, which receives the usual connection details, such as your IP address and the app’s name and version.</p>
+<p>Smooshed has Sparkle’s system-profile reporting turned off, so a check sends nothing about your Mac or your photos. Sparkle asks before it checks automatically, and you can always choose <strong>Smooshed → Check for Updates…</strong> yourself.</p></div>
+</div></section>
+<section id="contact" class="wrap detail" aria-labelledby="contact-heading">
+<h2 id="contact-heading">No accounts, ads, or analytics</h2>
+<p class="summary">Smooshed needs no account and includes no advertising or analytics. If you email for support, we receive only what you choose to include. This page will be updated if that changes. Questions: <a href="mailto:contact@brianrenshaw.app">contact@brianrenshaw.app</a>.</p>
+</section>
+</main>
+<footer><div class="wrap"><a href="/smooshed/">Back to Smooshed</a><a href="mailto:contact@brianrenshaw.app">Support</a><a href="/smooshed/results/">Test results</a><a href="/">All projects</a></div></footer>
+</body></html>

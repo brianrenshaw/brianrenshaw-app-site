@@ -50,6 +50,7 @@ details p{margin:.65rem 0;max-width:58rem}
 .real th,.real td{padding-inline:.4rem}
 .workflow img{border:1px solid #596860;border-radius:12px}
 footer{border-top:1px solid var(--line)}
+footer .wrap{flex-wrap:wrap}
 @media(max-width:720px){.wrap{width:calc(100% - 2.4rem)}.spread,.real .wrap,.workflow{grid-template-columns:1fr;gap:1.2rem}.hero{padding-block:2rem}h1{width:96%}.press-scene{max-width:30rem;margin:auto}.intro,.lead{max-width:38rem}.spread{margin-top:1.2rem}.workflow figure{max-width:34rem}.output{width:28%}th,td{padding:.8rem .3rem}thead th{font-size:.82rem}table{font-size:.94rem}}
 @media(max-width:390px){.wrap{width:calc(100% - 1.75rem)}th,td{padding-inline:.2rem}.real table{font-size:.89rem}}
 
