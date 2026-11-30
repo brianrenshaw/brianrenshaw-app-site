@@ -60,6 +60,13 @@ Verified November 28, 2026 through Apple's public lookup API, which reports an
 October 30, 2026 release date. The portfolio, product page, and support page now
 link to the App Store instead of promoting the TestFlight beta.
 
+Only iOS 1.0 is live. The native Mac app is not released (macOS 1.0 was rejected and
+1.1 is awaiting submission), so the App Store offers the iPad version on Macs with an
+Apple M1 chip or later. The homepage and support page say so and label the Mac
+screenshot as a preview. The support page describes the live 1.0 route planner: a
+waiting message during pauses and an automatic Your order check. When 1.1 ships,
+restore the native Mac wording, the countdown, and on-demand Your order checks.
+
 Pricing copy: free with three saved lists, unlimited places per list; Unlimited Lists is a
 one-time purchase across iPhone, iPad, and Mac, not a subscription. The price is shown by the
 App Store, so the site does not state it.
