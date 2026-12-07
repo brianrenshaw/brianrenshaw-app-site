@@ -60,8 +60,14 @@ Verified November 28, 2026 through Apple's public lookup API, which reports an
 October 30, 2026 release date. The portfolio, product page, and support page now
 link to the App Store instead of promoting the TestFlight beta.
 
+The native Mac app is not on the App Store yet: macOS 1.0 was rejected under 2.1(b)
+and its 1.1 resubmission is pending, so the App Store shows only the iPad build on Mac
+("Designed for iPad", not verified for macOS). Until macOS 1.1 is approved, the homepage
+and support page say iPhone and iPad, with the Mac app coming soon, and support omits
+Command-R. When it is live, restore "iPhone, iPad, and Mac", macOS 27, and Command-R.
+
 Pricing copy: free with three saved lists, unlimited places per list; Unlimited Lists is a
-one-time purchase across iPhone, iPad, and Mac, not a subscription. The price is shown by the
+one-time purchase across iPhone and iPad (and Mac once its app ships), not a subscription. The price is shown by the
 App Store, so the site does not state it.
 
 Product claims were checked against the sibling `NearMe/README.md` and
