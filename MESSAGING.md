@@ -34,6 +34,17 @@ Since October 8, 2026, there is no dashed placeholder card. Spreadsheet Tools, t
 
 Since October 8, 2026, at Brian’s request, the homepage intro, About section, and share image do not present AI as how the projects are made. The intro reads “Apps and projects for photography, reading, good meals, baseball, and everyday tasks.” Product copy may still name AI where it describes what a product does, such as Folio opening files saved from AI chats.
 
+## Homepage index, December 7, 2026
+
+The numbered list above and the “More projects” card grid describe an earlier homepage. The current homepage is a project index in four collections, with a platform carousel above it; there is no featured card pair and no Spreadsheet Tools strip, so the even-count rule above no longer applies. The filter status line counts every project: **18 projects** since Robot Memos was added. The order inside each collection, as built:
+
+- **Photography tools:** Ingest, Decks, Smooshed, Walkthrough.
+- **Everyday apps:** Nearabout, Reading Habit, Where Do We Eat, Who’s First?, Robot Health, Faded Recipes, Canceled (coming soon, last).
+- **Productivity:** CodeShot, Folio, Spreadsheet Tools, Valet Notes, Robot Memos (in testing, last).
+- **Writing:** Lankford Legends, What Did They Read?
+
+Unreleased apps sit last in their collection, after the released ones, with a status label in place of a download button and only a “Learn more” link (`data-status="coming-soon"`, `.release-status`). Canceled reads “Coming soon”; Robot Memos reads “In testing”. The share image `assets/social-projects-v15.png` still shows the older featured-pair layout and does not include Robot Health or Robot Memos; it was not rebuilt for either.
+
 ## Homepage presentation — October 16, 2026
 
 The Mobbin-informed homepage retains “Apps and tools by Brian Renshaw.” and the approved interests sentence. Brian rejected “I’m Brian. I make apps.”; keep the straightforward portfolio headline. Ingest and Decks keep their exact product headlines and existing availability labels, with shorter supporting summaries. Large native device compositions precede their descriptions. “More projects” filters only the nine secondary projects; Ingest and Decks remain featured above it. All eleven projects retain their existing order and links.
@@ -560,6 +571,40 @@ Added at Brian's request at `/valetnotes/`, following the Decks layout with iPho
 
 
 **Use cases (Brian, October 22, 2026):** phone-call notes sent to Drafts, a running task inbox sent to a task manager at day's end, today's three things as a checklist, starting a longer piece, tracking project feedback, and collecting quotes from Safari. Position it as a companion to Drafts, Bear, Obsidian, iA Writer, and Ulysses: a place to start with a few dedicated spaces. Build 21 added Space Actions: each space sends to Drafts, Bear, Ulysses, iA Writer, Obsidian (including the daily note), its task app, or a Markdown folder, and Control–Option–Command–A runs them from any Mac app. Live Markdown hides syntax except where the cursor is. Say a send archives only after the app confirms the save; iA Writer sends are limited to 4,000 characters. The Safari quote capture is the iPhone and iPad share extension; the Mac has none.
+
+## Robot Memos (December 7, 2026, draft for Brian to approve)
+
+Added at Brian’s request at `/robot-memos/`, with `support/` and `privacy/`, built like Robot Health. App source is the private sibling `apps/memos` project (`brianrenshaw/robot-memos`); its `README.md` and `PRIVACY.md` are the source of truth.
+
+**Audience:** People who think out loud and want what they said to end up somewhere useful: a notes app, an inbox, a newsletter draft, or an AI chat.
+
+**Headline:** Robot Memos (the app name, as Things and Drafts lead), with the line “A simple voice memo app for iPhone that sends your memos to the apps where you do your work.” Brian rejected “Record a memo and send it where it belongs.” as generic on December 7.
+
+**Supporting copy:** It works like Apple’s Voice Memos, with a few additions for getting things out. The transcript is written on the phone, and each memo can go to a folder, your inbox, apps such as Drafts, Claude, and ChatGPT, or your own tools through a simple web API.
+
+**Destination names (Brian, December 7):** a folder, your inbox, apps such as Drafts, Claude, and ChatGPT, and your own tools. “Through a simple web API” is acceptable shorthand for the website destination, but always explain it as sending each memo as JSON to a web address the person controls; the app does not host an API of its own. Inside the app the control is still named Connect a website, so support steps use that label.
+
+**Homepage summary:** A simple voice memo app that sends your memos to the apps where you do your work.
+
+**Page structure and voice (December 7, third pass).** Brian rejected two earlier drafts as full of AI tells: catchy headings (“Record, transcribe, send.”, “Tap once and start talking.”), a bold one-liner opening every paragraph (“Names come out right.”, “The list keeps count.”), “X, not Y” contrasts (“A recorder, not a workspace.”), idioms like “take it from there,” and his own name and “weekly newsletter” used as examples. The page now follows Just Press Record: plain section names that match the app (Recording, Transcription, Where memos go, Routing rules, Why I made it, Privacy) and ordinary sentences. Examples on the page must be neutral; never use Brian’s name, his newsletter, or his work as sample content. The routing example is a “Follow-ups” rule. Brian liked “In testing, not yet on the App Store.”; keep it as the hero status line.
+
+**Priorities, in order:** Recording is fast and safe (the audio is written to the iPhone as you speak; widgets, the Control Center and Action Button control, and Siri start it). Transcription happens on the iPhone with the bundled Whisper Large v3 Turbo model, offline. Where memos go: every memo or only by rule, per place. Routing rules and the routing note. Then the supporting details: recording while the last memo transcribes, the personal dictionary and transcribing again, Apple Intelligence titles and highlights, the This Week meter, light and dark.
+
+**Why Brian built it (his words, December 7, 2026):** recording memos has been part of his process for years; the tools he used grew into feature bloat with subscriptions for features he doesn’t use; he wanted a simple app, like Apple’s Voice Memos with a few extra features for getting memos out, that transcribes with the open-source Whisper model and sends memos to the places he actually does his work. It is not a place to do the work. The landing page carries this as a short first-person section, “Why I made it.” Don’t name competitors, and don’t claim Robot Memos has no subscription or is free until its pricing is decided.
+
+**Factual boundaries:**
+
+- In testing: build 12 is on internal TestFlight only. There is no public TestFlight link and it is not on the App Store, so the pages state “In testing, not yet on the App Store” and offer no download, beta link, or call to action. Never show the bundle id or App Store Connect id.
+- iPhone only (`TARGETED_DEVICE_FAMILY = 1`), iOS 26 or later.
+- Privacy: no account, no ads, no analytics; recording and transcription happen on the iPhone. Do not write “nothing comes to us” the way Robot Health does. Automatic email passes the memo’s title and transcript through Brian’s Cloudflare-hosted sender (memo@memos.brianrenshaw.app) to deliver it; titles and transcripts are not written to its database or logs, and Cloudflare keeps delivery records as the policy describes. Websites and apps receive memos directly from the iPhone.
+- The routing note is added above the transcript and marked as not part of it. Nothing is removed from what was said. Do not describe rules as editing, summarizing, or rewriting the memo.
+- Apps: the memo is also copied to the clipboard because not every app fills in text from a link. Do not promise that Claude fills in the text.
+- Screens are renders from the real SwiftUI views with neutral sample memos (re-rendered December 7 to remove Brian’s own newsletter examples), in iPhone frames with an added 9:41 status bar. Caption them as example memos. See `site/robot-memos/assets/SOURCES.md`.
+- The privacy page carries `PRIVACY.md` from the app repository word for word, with the same “Effective December 7, 2026” date, plus a contact line. The same policy is served at https://memos.brianrenshaw.app/privacy. Change both together.
+
+**Visual direction:** The app’s own look: black and white, with the record-button red (about `#EC3A34`) as the one accent. Light and dark follow the system; the routing-rules panel stays black in both, like the app’s recording screen. Same family header and footer as Robot Health.
+
+**When it ships:** add the App Store link to the header, hero, closing section, and homepage entry; replace “In testing” everywhere; move the homepage entry ahead of any unreleased app in its collection; update this section and the README.
 
 ### Who’s First? feature refresh, November 28, 2026
 

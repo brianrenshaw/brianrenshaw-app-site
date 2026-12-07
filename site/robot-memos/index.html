@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Robot Memos · A simple voice memo app for iPhone</title>
+<meta content="A simple voice memo app for iPhone. It transcribes on the phone with Whisper and sends each memo to a folder, your inbox, apps such as Drafts, Claude, and ChatGPT, or your own tools through a simple web API. In testing, not yet on the App Store." name="description"/>
+<link href="https://brianrenshaw.app/robot-memos/" rel="canonical"/>
+<meta content="website" property="og:type"/><meta content="Robot Memos" property="og:title"/>
+<meta content="A simple voice memo app for iPhone that sends your memos to the apps where you do your work. In testing, not yet on the App Store." property="og:description"/>
+<meta content="https://brianrenshaw.app/robot-memos/" property="og:url"/><meta content="https://brianrenshaw.app/robot-memos/assets/social.png" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/>
+<meta content="Robot Memos on iPhone: the memo list, the recording screen, and a memo with its routing note." property="og:image:alt"/><meta content="summary_large_image" name="twitter:card"/><meta content="https://brianrenshaw.app/robot-memos/assets/social.png" name="twitter:image"/>
+<meta content="#f4f4f6" media="(prefers-color-scheme: light)" name="theme-color"/><meta content="#000000" media="(prefers-color-scheme: dark)" name="theme-color"/><link href="/robot-memos/assets/icon.png" rel="icon"/>
+<link href="/assets/apps.css" rel="stylesheet"/><link href="/assets/family.css" rel="stylesheet"/><link href="/robot-memos/assets/site.css?v=3" rel="stylesheet"/></head>
+<body class="app-robot-memos">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="family-header"><a class="family-brand" href="/robot-memos/"><img alt="" height="36" src="/robot-memos/assets/icon.png" width="36"/>Robot Memos</a><nav aria-label="Main navigation"><a href="#where">Where memos go</a><a href="/robot-memos/support/">Support</a><span class="nav-status">In testing</span></nav></header>
+<main class="app-landing" id="main" tabindex="-1">
+<section aria-labelledby="intro-heading" class="rm-hero"><div><img alt="" class="rm-icon" height="88" src="/robot-memos/assets/icon.png" width="88"/><h1 id="intro-heading">Robot Memos</h1><p class="rm-tagline">A simple voice memo app for iPhone that sends your memos to the apps where you do your work.</p><p class="intro">It works like Apple’s Voice Memos, with a few extra features for getting memos out. It transcribes on the iPhone and can send each memo to a folder, your inbox, apps such as Drafts, Claude, and ChatGPT, or your own tools through a simple web API.</p><div class="rm-status"><span aria-hidden="true" class="dot"></span><p>In testing, not yet on the App Store.</p></div></div>
+<div class="rm-shot"><img alt="The recording screen: a live waveform, the timer at 1:24, and the line Saved on this iPhone as you speak" decoding="async" fetchpriority="high" height="2760" src="/robot-memos/assets/responsive/framed-recording-960.webp" srcset="/robot-memos/assets/responsive/framed-recording-480.webp 480w, /robot-memos/assets/responsive/framed-recording-960.webp 960w, /robot-memos/assets/framed-recording.webp 1350w" sizes="(max-width: 600px) 60vw, 300px" width="1350"/></div></section>
+
+<section aria-labelledby="record-heading" class="section rm-row"><div><h2 id="record-heading">Recording</h2><div class="rm-points">
+<p>Tap Record and talk. The audio is saved to your iPhone as you speak, so a recording that gets interrupted can still be transcribed later. You can start a new memo while the last one is still being transcribed.</p>
+<p>To start recording without opening the app first, use the Home Screen or Lock Screen widget, the Control Center control, the Action Button, or Siri: “Record a memo in Robot Memos.”</p>
+</div></div><div class="rm-shot"><picture><source media="(prefers-color-scheme: dark)" srcset="/robot-memos/assets/responsive/framed-home-dark-480.webp 480w, /robot-memos/assets/responsive/framed-home-dark-960.webp 960w, /robot-memos/assets/framed-home-dark.webp 1350w" sizes="(max-width: 600px) 60vw, 300px"/><img alt="The memo list: this week’s words, speaking pace and typing time saved, then example memos grouped by week, two with colored rule tags" decoding="async" height="2760" loading="lazy" src="/robot-memos/assets/responsive/framed-home-light-960.webp" srcset="/robot-memos/assets/responsive/framed-home-light-480.webp 480w, /robot-memos/assets/responsive/framed-home-light-960.webp 960w, /robot-memos/assets/framed-home-light.webp 1350w" sizes="(max-width: 600px) 60vw, 300px" width="1350"/></picture></div></section>
+
+<section aria-labelledby="transcript-heading" class="section rm-narrow"><h2 id="transcript-heading">Transcription</h2>
+<p>Robot Memos transcribes on the iPhone with Whisper Large v3 Turbo, an open-source speech model that comes with the app. It doesn’t need an internet connection.</p>
+<p>If a name keeps coming out wrong, add it to the personal dictionary. You can transcribe any recording again. Apple Intelligence can suggest a title and pick out highlights.</p>
+<p>The top of the memo list shows how many words you recorded this week, how fast you talk, and about how much typing that saved.</p>
+</section>
+
+<section aria-labelledby="where-heading" class="section rm-row reverse" id="where"><div><h2 id="where-heading">Where memos go</h2><p class="rm-lead">Every memo stays in the app. You can also send memos to these places, either every memo or only the ones a rule sends there.</p><dl class="rm-dest">
+<div><dt>Folders</dt><dd>A Markdown file in iCloud Drive or another folder in Files. The audio can go too.</dd></div>
+<div><dt>Your inbox</dt><dd>The transcript is emailed to an address you verify once.</dd></div>
+<div><dt>Apps</dt><dd>Drafts, Claude, ChatGPT, or any app that opens a link. The memo is also copied, because some apps don’t fill in text from a link. Drafts can also pick memos up in its inbox.</dd></div>
+<div><dt>Your own tools</dt><dd>Each memo is sent as JSON to a web address you control. The app gives you a setup prompt to paste into the AI that builds your site or tool.</dd></div>
+</dl></div><div class="rm-shot"><img alt="Settings: Where memos go lists This iPhone, Folders, Drafts, My site and Claude, then two rules, Follow-ups and Ask Claude" decoding="async" height="2760" loading="lazy" src="/robot-memos/assets/responsive/framed-settings-dark-960.webp" srcset="/robot-memos/assets/responsive/framed-settings-dark-480.webp 480w, /robot-memos/assets/responsive/framed-settings-dark-960.webp 960w, /robot-memos/assets/framed-settings-dark.webp 1350w" sizes="(max-width: 600px) 60vw, 300px" width="1350"/></div></section>
+
+<section aria-labelledby="rules-heading" class="section"><div class="rm-panel"><div><h2 id="rules-heading">Routing rules</h2><p>A rule listens for a phrase. If you say it while recording, the memo goes to the places the rule names. You can also give the rule instructions. They go in a note above the transcript, marked as not part of what you said, so an AI that reads the memo later knows to follow them. The transcript isn’t changed.</p>
+<figure class="rm-code"><figcaption>Example: what arrives in Drafts</figcaption><pre>ROUTING NOTE (added by Robot Memos; not part of the transcript)
+Rule: Follow-ups
+Heard: "follow up"
+Instructions: Turn this into a task list.
+END ROUTING NOTE
+
+TRANSCRIPT
+Follow up with the roofer about Thursday, and ask whether
+the permit came through.</pre></figure></div><img alt="A memo titled Follow up with the roofer, with its routing note: the Follow-ups rule, the phrase it heard, the instruction Turn this into a task list, and Sent to Drafts" decoding="async" height="2760" loading="lazy" src="/robot-memos/assets/responsive/framed-detail-dark-960.webp" srcset="/robot-memos/assets/responsive/framed-detail-dark-480.webp 480w, /robot-memos/assets/responsive/framed-detail-dark-960.webp 960w, /robot-memos/assets/framed-detail-dark.webp 1350w" sizes="(max-width: 600px) 60vw, 300px" width="1350"/></div><p class="rm-note">Screens and memos are examples.</p></section>
+
+<section aria-labelledby="why-heading" class="section rm-maker"><h2 id="why-heading">Why I made it</h2><p>Recording voice memos has been part of my process for years. Some of the apps I used kept adding features, and I didn’t want to pay a subscription for features I wasn’t going to use.</p><p>Robot Memos is basically Apple’s Voice Memos with a few extra features that make it easier to get things out. It transcribes on the iPhone with the open-source Whisper model and sends memos to the places where I actually do my work. It isn’t meant to be a place to do the work.</p><p class="rm-sign">Brian Renshaw</p></section>
+
+<section aria-labelledby="private-heading" class="section rm-narrow"><h2 id="private-heading">Privacy</h2><p>There’s no account, no ads, and no analytics. Recording and transcription happen on the iPhone, and memos leave it only when you’ve set up somewhere for them to go. Folders, apps, and your own tools get memos directly from the iPhone.</p><p>Automatic email works differently. To deliver it, the title and transcript pass through our sender on Cloudflare, which doesn’t save them to its database or logs. The <a href="/robot-memos/privacy/">privacy policy</a> has the details, including what Cloudflare keeps.</p></section>
+
+<section aria-labelledby="closing-heading" class="section closing"><img alt="" class="rm-icon" height="72" src="/robot-memos/assets/icon.png" width="72"/><h2 id="closing-heading">Still in testing.</h2><p>Robot Memos isn’t on the App Store yet, and there’s no public beta. Questions until then: <a href="mailto:contact@brianrenshaw.app">contact@brianrenshaw.app</a>.</p></section>
+</main>
+<footer class="family-footer"><span>© 2026 Brian Renshaw</span><nav aria-label="Footer"><a href="/robot-memos/support/">Support</a><a href="/robot-memos/privacy/">Privacy</a><a href="mailto:contact@brianrenshaw.app">Contact</a><a class="portfolio-home-link" href="/">← Brian’s homepage</a></nav></footer>
+</body>
+</html>

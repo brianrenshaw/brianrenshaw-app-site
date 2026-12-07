@@ -1,0 +1,84 @@
+{
+  "images": [
+    {
+      "file": "framed-home-light.webp",
+      "width": 1350,
+      "height": 2760,
+      "sha256": "5e97cd46dda85eb5aec9da147407576e15caacca17d5e2c11b693d77b325aeff",
+      "source": "docs/robot-memos/screens/home-light.png",
+      "sourceSha256": "70248d7e089827ff78d89bfe2db89e1367815c816959533e15acff9a1ea4be22",
+      "statusBar": "9:41 glyphs from site/valetnotes/assets/build22-phone-writing.webp, drawn black",
+      "frameBase": "decks/assets/oct06-framed-phone-camera.webp",
+      "frameBaseSha256": "327ced31ca3fc3d69dc16277d13cf5e8a1f6774d8fc7078c1a2021d397c35af7",
+      "presentation": "Apple Frames iPhone 17 Pro Silver bezel; the screen pixels that matched oct06-phone-camera.webp exactly (98.7% of the screen) were replaced; bezel pixels kept; no resampling.",
+      "responsive": [
+        "framed-home-light-480.webp",
+        "framed-home-light-960.webp"
+      ]
+    },
+    {
+      "file": "framed-home-dark.webp",
+      "width": 1350,
+      "height": 2760,
+      "sha256": "fe38e1ba8c9437c5e21b807d4395b64dc30bf19e209d4ff079cba4a73f6400e2",
+      "source": "docs/robot-memos/screens/home-dark.png",
+      "sourceSha256": "fae9157e6d3ba83d96097b92019420616cf564c6fcd0b63e3387e48938bcde6d",
+      "statusBar": "9:41 glyphs from site/valetnotes/assets/build22-phone-writing.webp, drawn white",
+      "frameBase": "decks/assets/oct06-framed-phone-camera.webp",
+      "frameBaseSha256": "327ced31ca3fc3d69dc16277d13cf5e8a1f6774d8fc7078c1a2021d397c35af7",
+      "presentation": "Apple Frames iPhone 17 Pro Silver bezel; the screen pixels that matched oct06-phone-camera.webp exactly (98.7% of the screen) were replaced; bezel pixels kept; no resampling.",
+      "responsive": [
+        "framed-home-dark-480.webp",
+        "framed-home-dark-960.webp"
+      ]
+    },
+    {
+      "file": "framed-recording.webp",
+      "width": 1350,
+      "height": 2760,
+      "sha256": "31ba14215852d0a437eedea7797ea9849e78cdcf9af60a88b51feaa5dbe46f42",
+      "source": "docs/robot-memos/screens/recording.png",
+      "sourceSha256": "c5193fc061396e8a7f8b1e7d132c68fe46fcca33272a8142cc56f1997b809c53",
+      "statusBar": "9:41 glyphs from site/valetnotes/assets/build22-phone-writing.webp, drawn white",
+      "frameBase": "decks/assets/oct06-framed-phone-camera.webp",
+      "frameBaseSha256": "327ced31ca3fc3d69dc16277d13cf5e8a1f6774d8fc7078c1a2021d397c35af7",
+      "presentation": "Apple Frames iPhone 17 Pro Silver bezel; the screen pixels that matched oct06-phone-camera.webp exactly (98.7% of the screen) were replaced; bezel pixels kept; no resampling.",
+      "responsive": [
+        "framed-recording-480.webp",
+        "framed-recording-960.webp"
+      ]
+    },
+    {
+      "file": "framed-detail-dark.webp",
+      "width": 1350,
+      "height": 2760,
+      "sha256": "897b69b237f721817ac0a43df7b485a53c325fa02857789b9226fad81444d04b",
+      "source": "docs/robot-memos/screens/detail-dark.png",
+      "sourceSha256": "747a1e17f4b723ad506546ac3136ac958b404c04f6f65ddf92c56ed63c1ffff3",
+      "statusBar": "9:41 glyphs from site/valetnotes/assets/build22-phone-writing.webp, drawn white",
+      "frameBase": "decks/assets/oct06-framed-phone-camera.webp",
+      "frameBaseSha256": "327ced31ca3fc3d69dc16277d13cf5e8a1f6774d8fc7078c1a2021d397c35af7",
+      "presentation": "Apple Frames iPhone 17 Pro Silver bezel; the screen pixels that matched oct06-phone-camera.webp exactly (98.7% of the screen) were replaced; bezel pixels kept; no resampling.",
+      "responsive": [
+        "framed-detail-dark-480.webp",
+        "framed-detail-dark-960.webp"
+      ]
+    },
+    {
+      "file": "framed-settings-dark.webp",
+      "width": 1350,
+      "height": 2760,
+      "sha256": "f4b1d4bede2c6ed672ba693c9de4a0aadac4eeaa53bd253301734cc28fea3b30",
+      "source": "docs/robot-memos/screens/settings-dark.png",
+      "sourceSha256": "560792a3d3c20462faf03bb118bc6fa6246132cf6778a207f9956d6ef2d4ea15",
+      "statusBar": "9:41 glyphs from site/valetnotes/assets/build22-phone-writing.webp, drawn white",
+      "frameBase": "decks/assets/oct06-framed-phone-camera.webp",
+      "frameBaseSha256": "327ced31ca3fc3d69dc16277d13cf5e8a1f6774d8fc7078c1a2021d397c35af7",
+      "presentation": "Apple Frames iPhone 17 Pro Silver bezel; the screen pixels that matched oct06-phone-camera.webp exactly (98.7% of the screen) were replaced; bezel pixels kept; no resampling.",
+      "responsive": [
+        "framed-settings-dark-480.webp",
+        "framed-settings-dark-960.webp"
+      ]
+    }
+  ]
+}

@@ -42,6 +42,8 @@ GitHub Actions validates links, anchors, local assets, canonical addresses and A
 | Decks | `/decks/` | `support/`, `privacy/` |
 | Valet Notes | `/valetnotes/` | `support/`, `privacy/` |
 | Ingest | `/ingest/` | `quick-start/`, `guide/`, `shortcuts/`, `templates/`, `automation/`, `support/`, `privacy/`, `release-notes/` |
+| Robot Health | `/robot-health/` | `support/`, `privacy/` |
+| Robot Memos | `/robot-memos/` | `support/`, `privacy/` |
 
 Support email remains contact@brianrenshaw.app. Keep app-specific privacy policies accurate; don’t substitute a generic portfolio policy. Existing policy language was preserved, and Reading Habit’s new policy reflects its local implementation (private iCloud, Open Library/Apple cover lookups, user-selected link resolution and imports).
 
@@ -69,6 +71,8 @@ Walkthrough moved from `/listing-namer/` to `/walkthrough/` on September 17, 202
 Release notes are published at `/walkthrough/release-notes/`, with links in the native app’s Help menu and Settings. Public copy leads with organizing and renaming listing photos before MLS upload, for real estate photographers and agents equally. Property outlines, markers, nearby places, and cropping support that final preparation workflow. Avoid guarantees about how an MLS or website orders uploads. Read the Walkthrough section of `MESSAGING.md` before changing it, including the rule against describing settings export as “sync.”
 
 Canceled is at `/canceled/`, a landing page only. The app is in development for iPhone and iPad, is not on TestFlight, and has nothing to download, so the page states status and offers no call to action. Its native source is in the sibling `canceled-app` project. Add `support/` and `privacy/` when it reaches TestFlight, and add `canceled` to the required-routes list in `scripts/check_site.py` at the same time. Page assets under `site/canceled/assets/` are copied from that project; its Archivo woff2 is the same file already bundled for Where Do We Eat.
+
+Robot Memos is at `/robot-memos/`, with `support/` and `privacy/`, built like `/robot-health/`. Its native source is the private sibling `apps/memos` project (`brianrenshaw/robot-memos`). It is in internal TestFlight testing only, so the pages state that status and offer no download or beta link, following Canceled. When it reaches the App Store, add the store link and update the status lines on all three pages, the homepage entry if there is one, and the Robot Memos section of `MESSAGING.md`. The privacy page carries the app's `PRIVACY.md`, which is also served at https://memos.brianrenshaw.app/privacy; change both together. Screens are rendered from the app's SwiftUI views; see `site/robot-memos/assets/SOURCES.md`.
 
 Valet Notes is at `/valetnotes/`, with `support/` and `privacy/`. Its app source is in the `valet-notes` project. The App Store listing, https://apps.apple.com/app/id6824751025, offers the iPhone and iPad app and the native Mac app, which requires macOS 14 or later. Screenshots are rebuilt with `python3 scripts/build_valetnotes_assets.py` and `python3 scripts/build_product_previews.py`; capture steps and provenance are in `site/valetnotes/assets/SOURCES.md`. Read the Valet Notes section of `MESSAGING.md` before changing copy.
 
