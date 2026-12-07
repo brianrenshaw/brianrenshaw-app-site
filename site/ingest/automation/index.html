@@ -99,7 +99,8 @@
 
 <section id="callbacks" class="guide-section">
 <h2 id="callbacks-2">Callbacks</h2>
-<p>Every link takes <code>x-success</code> and <code>x-error</code>, in the x-callback-url style. Ingest opens your success URL with a <code>paths</code> parameter listing what it acted on, or your error URL with an <code>errorMessage</code>. That is what lets a Shortcut hand work to Ingest and carry on when it comes back.</p>
+<p>Every link takes <code>x-success</code> and <code>x-error</code>, in the x-callback-url style. Ingest opens your success URL when the link works, or your error URL with an <code>errorMessage</code>. That is what lets a Shortcut hand work to Ingest and carry on when it comes back.</p>
+<p>The success URL gets a <code>paths</code> parameter, the selected photos’ locations separated by commas, only when photos are selected and you approve sending them. Otherwise it arrives without <code>paths</code>, so check whether the value is there before using it. In Shortcuts, add an <strong>If</strong> action that tests whether it has any value, and give the Otherwise branch something sensible to do.</p>
 <p>Callback URLs are values inside a URL, so they need encoding twice over. Build them with a tool rather than by hand.</p>
 </section>
 
