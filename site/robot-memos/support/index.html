@@ -8,7 +8,7 @@
 <p>Tap Record in the app. To start without opening it first, add the Record widget to your Home Screen or Lock Screen, add the Record a Memo control to Control Center or the Action Button, or tell Siri “Record a memo in Robot Memos.” The first recording asks for microphone access. Allow notifications if you want to stop a recording from the Lock Screen.</p>
 <p>You can start a new recording while the last one is still transcribing.</p>
 <h2 id="transcribe">Transcription</h2>
-<p>The Whisper Large v3 Turbo speech model comes with the app and runs on your iPhone, so transcription works without a connection. If a memo shows Not transcribed yet, or the transcript came out wrong, open the memo’s menu and tap Transcribe again. Copies already emailed or sent to Drafts aren’t sent twice.</p>
+<p>The Whisper Large v3 Turbo speech model comes with the app and runs on your iPhone, so transcription works without a connection. If a memo shows Not transcribed yet, or the transcript came out wrong, open the memo’s menu and tap Transcribe again.</p>
 <p>To transcribe a recording made somewhere else, tap the settings button at the top of the memo list and choose Import an audio file.</p>
 <h2 id="dictionary">Names come out wrong</h2>
 <p>In Settings, scroll to Personal dictionary. Add one preferred spelling per line, or a correction in the form <code>wrong spelling =&gt; right spelling</code>. To fix one memo, open it and tap Edit transcript.</p>
@@ -18,8 +18,10 @@
 <p>In Settings, Where memos go lists every place. Each memo is always kept on your iPhone, and folders get every memo. For Email, Drafts, each website, and each app, turn on Send every memo in that place’s screen. Leave it off and only routing rules send memos there.</p>
 <h2 id="folders">Save memos to a folder</h2>
 <p>In Where memos go, tap Folders, then Add folder, and choose a folder in iCloud Drive or another location in Files. Each new memo is saved there as a Markdown file. Turn on Include original audio to save the recording too. A folder you add receives memos recorded after you add it. Removing a folder stops new copies and leaves the ones already there.</p>
-<h2 id="email">Email memos automatically</h2>
-<p>In Where memos go, tap Email, enter the address, and tap Send verification code. Enter the code to verify the address once. Memos come from memo@memos.brianrenshaw.app with the subject “Your Robot Memos transcript,” and the title and transcript in the body. Choose Disconnect email to stop and revoke the connection.</p>
+<h2 id="email">Send memos by email</h2>
+<p>In Settings, tap Add a place, then Email. A memo sent to Email opens as a new message in your iPhone’s default email app, with the memo’s title as the subject and the transcript below, plus any routing note above it. Read it over and tap Send; it goes from your own email account. Robot Memos doesn’t send email itself.</p>
+<p>Add an address under Send to if you want the To line filled in. Turn on Send every memo to email every memo, or leave it off so only routing rules send memos there. If the memo finishes while Robot Memos is in the background, a notification opens the message. A very long memo is shortened in the message, and the whole memo is copied so you can paste it in.</p>
+<p>To change which email app opens, go to the iPhone’s Settings, then Apps, Default Apps, Email.</p>
 <h2 id="drafts">Send memos to Drafts</h2>
 <p>Turn on file import in Drafts. Then in Robot Memos, tap Drafts in Where memos go and choose iCloud Drive, then Drafts, then Inbox. Drafts imports the title and transcript the next time it opens.</p>
 <h2 id="website">Send memos to your own site or tool</h2>
