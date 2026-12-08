@@ -4,9 +4,9 @@
       "file": "framed-home-light.webp",
       "width": 1350,
       "height": 2760,
-      "sha256": "5e97cd46dda85eb5aec9da147407576e15caacca17d5e2c11b693d77b325aeff",
+      "sha256": "45c1279a24e7ed3b0125309136f41f518427a6dd105759d05385b9f07b02d57a",
       "source": "docs/robot-memos/screens/home-light.png",
-      "sourceSha256": "70248d7e089827ff78d89bfe2db89e1367815c816959533e15acff9a1ea4be22",
+      "sourceSha256": "3ed922a158493bca4627ae0b1e7b51b2995717530761ecef0f43a0640d8c1fb1",
       "statusBar": "9:41 glyphs from site/valetnotes/assets/build22-phone-writing.webp, drawn black",
       "frameBase": "decks/assets/oct06-framed-phone-camera.webp",
       "frameBaseSha256": "327ced31ca3fc3d69dc16277d13cf5e8a1f6774d8fc7078c1a2021d397c35af7",
@@ -20,9 +20,9 @@
       "file": "framed-home-dark.webp",
       "width": 1350,
       "height": 2760,
-      "sha256": "fe38e1ba8c9437c5e21b807d4395b64dc30bf19e209d4ff079cba4a73f6400e2",
+      "sha256": "dc02f3a26b4f01756a7b23038c963cd771beee9de03c24ce6631cbf17abd30eb",
       "source": "docs/robot-memos/screens/home-dark.png",
-      "sourceSha256": "fae9157e6d3ba83d96097b92019420616cf564c6fcd0b63e3387e48938bcde6d",
+      "sourceSha256": "df5bc61b45ddd94729085fe0f16224fbb776de9ffa230b6ef2865637847a603b",
       "statusBar": "9:41 glyphs from site/valetnotes/assets/build22-phone-writing.webp, drawn white",
       "frameBase": "decks/assets/oct06-framed-phone-camera.webp",
       "frameBaseSha256": "327ced31ca3fc3d69dc16277d13cf5e8a1f6774d8fc7078c1a2021d397c35af7",
@@ -52,9 +52,9 @@
       "file": "framed-detail-dark.webp",
       "width": 1350,
       "height": 2760,
-      "sha256": "897b69b237f721817ac0a43df7b485a53c325fa02857789b9226fad81444d04b",
+      "sha256": "64f1fa275dea46ab69636c240819e7c3d008125df3170311f6e49fd8ef34e43d",
       "source": "docs/robot-memos/screens/detail-dark.png",
-      "sourceSha256": "747a1e17f4b723ad506546ac3136ac958b404c04f6f65ddf92c56ed63c1ffff3",
+      "sourceSha256": "0cd85f85ce9abc8c36fb468e0cfe73f6f3e46bf39254f063c53c3cb512565569",
       "statusBar": "9:41 glyphs from site/valetnotes/assets/build22-phone-writing.webp, drawn white",
       "frameBase": "decks/assets/oct06-framed-phone-camera.webp",
       "frameBaseSha256": "327ced31ca3fc3d69dc16277d13cf5e8a1f6774d8fc7078c1a2021d397c35af7",
@@ -68,9 +68,9 @@
       "file": "framed-settings-dark.webp",
       "width": 1350,
       "height": 2760,
-      "sha256": "f4b1d4bede2c6ed672ba693c9de4a0aadac4eeaa53bd253301734cc28fea3b30",
+      "sha256": "24a75f6243852f8e3c7772c005c8e02d561b9ed726ae135c6b2861c57e596bca",
       "source": "docs/robot-memos/screens/settings-dark.png",
-      "sourceSha256": "560792a3d3c20462faf03bb118bc6fa6246132cf6778a207f9956d6ef2d4ea15",
+      "sourceSha256": "367b7a7cfcdf3b43b94bd7998d4f149989e6dfaf7f47c31fe2aa27cba9a44d67",
       "statusBar": "9:41 glyphs from site/valetnotes/assets/build22-phone-writing.webp, drawn white",
       "frameBase": "decks/assets/oct06-framed-phone-camera.webp",
       "frameBaseSha256": "327ced31ca3fc3d69dc16277d13cf5e8a1f6774d8fc7078c1a2021d397c35af7",
@@ -78,6 +78,38 @@
       "responsive": [
         "framed-settings-dark-480.webp",
         "framed-settings-dark-960.webp"
+      ]
+    },
+    {
+      "file": "framed-settings-car-dark.webp",
+      "width": 1350,
+      "height": 2760,
+      "sha256": "b8faa690684c48e535044d77eddf9e126f4f214c21a03ef18b146435e0cf43c1",
+      "source": "docs/robot-memos/screens/settings-car-dark.png",
+      "sourceSha256": "a5b6258cd5732c3a0d939aa4b83fcbfc9ec4c531ef01b51c2ebcc2262a37466f",
+      "statusBar": "the simulator's own, overridden to 9:41 with simctl status_bar",
+      "frameBase": "decks/assets/oct06-framed-phone-camera.webp",
+      "frameBaseSha256": "327ced31ca3fc3d69dc16277d13cf5e8a1f6774d8fc7078c1a2021d397c35af7",
+      "presentation": "Apple Frames iPhone 17 Pro Silver bezel; the screen pixels that matched oct06-phone-camera.webp exactly (98.7% of the screen) were replaced; bezel pixels kept; no resampling.",
+      "responsive": [
+        "framed-settings-car-dark-480.webp",
+        "framed-settings-car-dark-960.webp"
+      ]
+    },
+    {
+      "file": "framed-deleted-dark.webp",
+      "width": 1350,
+      "height": 2760,
+      "sha256": "26cf748174780a5a9ef2a7cfc40d4c6fc5d1c1540aa1401f661b4cdfb700e889",
+      "source": "docs/robot-memos/screens/deleted-dark.png",
+      "sourceSha256": "c585809ff86d64fc96a3521f90c6a9ef9c8568bd18de4cabefbe34f6c380a15b",
+      "statusBar": "9:41 glyphs from site/valetnotes/assets/build22-phone-writing.webp, drawn white",
+      "frameBase": "decks/assets/oct06-framed-phone-camera.webp",
+      "frameBaseSha256": "327ced31ca3fc3d69dc16277d13cf5e8a1f6774d8fc7078c1a2021d397c35af7",
+      "presentation": "Apple Frames iPhone 17 Pro Silver bezel; the screen pixels that matched oct06-phone-camera.webp exactly (98.7% of the screen) were replaced; bezel pixels kept; no resampling.",
+      "responsive": [
+        "framed-deleted-dark-480.webp",
+        "framed-deleted-dark-960.webp"
       ]
     }
   ]

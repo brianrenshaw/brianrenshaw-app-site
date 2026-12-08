@@ -3,9 +3,11 @@
 
 The screen renders in docs/robot-memos/screens/*.png (1206 x 2622) are drawn from the real
 SwiftUI views with neutral sample memos and no status bar. docs/robot-memos/WebsiteRenderTests.swift
-makes them; see site/robot-memos/assets/SOURCES.md. The icon comes from the app repository. Each one gets:
+makes them; see site/robot-memos/assets/SOURCES.md. One screen, settings-car-dark, is instead an
+iOS Simulator screenshot of the same app and sample data, with the simulator's status bar set to 9:41;
+it keeps that status bar. The icon comes from the app repository. Each one gets:
 
-1. A 9:41 status bar. The glyphs (time, full signal, Wi-Fi, charging battery) are lifted from a
+1. A 9:41 status bar, unless the screen is a simulator screenshot that already has one. The glyphs (time, full signal, Wi-Fi, charging battery) are lifted from a
    real iPhone 17 Pro simulator capture already on this site (Valet Notes, status bar overridden
    to 9:41) by separating them from that capture's flat background, then drawn in black on light
    screens and white on dark ones. The battery keeps its green.
@@ -33,7 +35,9 @@ STATUS_SOURCE = ROOT / 'site/valetnotes/assets/build22-phone-writing.webp'
 FRAME, FRAME_SCREEN = 'oct06-framed-phone-camera.webp', 'oct06-phone-camera.webp'
 SHOTS = {  # name: dark status bar?
     'home-light': False, 'home-dark': True, 'recording': True, 'detail-dark': True, 'settings-dark': True,
+    'settings-car-dark': True, 'deleted-dark': True,
 }
+CAPTURED = {'settings-car-dark'}  # simulator screenshots with their own 9:41 status bar
 STATUS_HEIGHT = 150  # pixels; the renders leave the top 62 points (186 pixels) clear for the status bar
 BATTERY_X = 1000     # glyphs right of this are the battery in the status source
 ISLAND = (413, 40, 793, 153)  # screen pixels covered by the Dynamic Island pill
@@ -75,11 +79,12 @@ def status_layers():
     return glyphs, battery
 
 
-def add_status_bar(screen, dark, glyphs, battery):
+def add_status_bar(screen, dark, glyphs, battery, captured=False):
     out = screen.convert('RGBA')
-    ink = Image.new('RGBA', glyphs.size, (255, 255, 255, 255) if dark else (0, 0, 0, 255))
-    out.paste(ink, (0, 0), glyphs)
-    out.alpha_composite(battery, (0, 0))
+    if not captured:
+        ink = Image.new('RGBA', glyphs.size, (255, 255, 255, 255) if dark else (0, 0, 0, 255))
+        out.paste(ink, (0, 0), glyphs)
+        out.alpha_composite(battery, (0, 0))
     # iOS draws the Dynamic Island as one black pill over the two hardware cutouts in the bezel
     # (measured at x 417-789, y 43-150 on this screen). Without it a light screen shows between them.
     ImageDraw.Draw(out).rounded_rectangle(ISLAND, radius=(ISLAND[3] - ISLAND[1]) // 2, fill=(0, 0, 0, 255))
@@ -121,7 +126,8 @@ DEST.mkdir(parents=True, exist_ok=True)
 glyphs, battery = status_layers()
 for name, dark in SHOTS.items():
     source = SCREENS / (name + '.png')
-    screen = add_status_bar(Image.open(source).convert('RGB'), dark, glyphs, battery)
+    captured = name in CAPTURED
+    screen = add_status_bar(Image.open(source).convert('RGB'), dark, glyphs, battery, captured)
     framed, share = reframe(screen)
     target = save(framed, DEST / ('framed-%s.webp' % name))
     variants = []
@@ -130,7 +136,8 @@ for name, dark in SHOTS.items():
         variants.append(save(small, DEST / 'responsive' / ('framed-%s-%d.webp' % (name, w)), lossless=False).name)
     entries.append(dict(file=target.name, width=framed.width, height=framed.height, sha256=sha(target),
                         source='docs/robot-memos/screens/%s.png' % name, sourceSha256=sha(source),
-                        statusBar='9:41 glyphs from %s, drawn %s' % (STATUS_SOURCE.relative_to(ROOT), 'white' if dark else 'black'),
+                        statusBar=('the simulator\'s own, overridden to 9:41 with simctl status_bar' if captured else
+                                   '9:41 glyphs from %s, drawn %s' % (STATUS_SOURCE.relative_to(ROOT), 'white' if dark else 'black')),
                         frameBase='decks/assets/' + FRAME, frameBaseSha256=sha(DECKS / FRAME),
                         presentation='Apple Frames iPhone 17 Pro Silver bezel; the screen pixels that matched %s exactly '
                                      '(%.1f%% of the screen) were replaced; bezel pixels kept; no resampling.' % (FRAME_SCREEN, share * 100),
