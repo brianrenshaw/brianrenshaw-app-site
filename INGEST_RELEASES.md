@@ -52,6 +52,7 @@ Anchor ids under `/ingest/` are a contract: the app's Help menu, the appcast, an
 
 | Version | Build | Date | Notes |
 | --- | --- | --- | --- |
+| 0.9.9.14 | 68 | December 9, 2026 | Send to Photos imports in small batches, reuses confirmed imports after an interruption, and reports how many files are left. |
 | 0.9.9.13 | 67 | December 2, 2026 | Create Project for a real estate address and Continue on the next card; metadata commands work again after a canceled Import; safer settings import, links and import folders. |
 | 0.9.9.12 | 66 | November 27, 2026 | Removed Ask Claude and the Apple Intelligence suggestions; card cleanup deletes an original only when its copy is still there and unchanged; Organize trashes originals under their own names. |
 | 0.9.9.11 | 65 | November 27, 2026 | Browse the receiving folder in the current tab and follow copy and verification progress in the footer popover. |

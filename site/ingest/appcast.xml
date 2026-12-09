@@ -3,6 +3,17 @@
     <channel>
         <title>Ingest</title>
         <item>
+            <title>0.9.9.14</title>
+            <pubDate>Wed, 09 Dec 2026 07:54:37 -0500</pubDate>
+            <sparkle:version>68</sparkle:version>
+            <sparkle:shortVersionString>0.9.9.14</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/brianrenshaw/brianrenshaw-app-site/releases/download/ingest-v0.9.9.14/Ingest-0.9.9.14.dmg" length="24427172" type="application/octet-stream" sparkle:edSignature="JHHdG9XeH3xyXwMpXiLDSTmciTaFEP8kPrEfLZNaU5xNaPvWqbxhcxePMp5OrbXm7/FEBS38/VP/XgcxMpIZAA==" />
+            <description sparkle:format="html">&lt;!doctype html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset="utf-8"&gt;&lt;meta name="color-scheme" content="light dark"&gt;&lt;style&gt;body{font:13px -apple-system,BlinkMacSystemFont,sans-serif;line-height:1.5;margin:18px}h2{font-size:18px}ul{padding-left:22px}li{margin-bottom:12px}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;h2&gt;Ingest 0.9.9.14&lt;/h2&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Send to Photos&lt;/strong&gt; now sends large selections in batches of eight. The progress display shows how far the send has reached, and the summary tells you how many files are still waiting if you stop.&lt;/li&gt;&lt;li&gt;If a send is interrupted, select the files and send them again. Ingest reuses photos it can confirm are already in your library and continues with the remaining files. If Photos may have received a file but Ingest cannot confirm it, Ingest directs you to &lt;strong&gt;Import History&lt;/strong&gt; before trying that file again.&lt;/li&gt;&lt;li&gt;Ingest checks that each staged copy matches its source before asking Photos to import it.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Requires macOS 15 or later and an Apple silicon Mac.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</description>
+            <sparkle:fullReleaseNotesLink>https://ingestphotoapp.com/release-notes/#v0.9.9.14</sparkle:fullReleaseNotesLink>
+        </item>
+        <item>
             <title>0.9.9.13</title>
             <pubDate>Wed, 02 Dec 2026 08:28:14 -0500</pubDate>
             <sparkle:version>67</sparkle:version>
