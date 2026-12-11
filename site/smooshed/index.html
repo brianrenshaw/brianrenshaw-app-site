@@ -43,7 +43,7 @@
 <li><h3>Drop photos or a whole folder</h3><p>Drag JPEGs or folders into the window, or press ⌘O. A dropped folder keeps its name and subfolders in the copy.</p></li>
 <li><h3>About half the size</h3><p>The automatic Compact setting picks the compression for each photo. On 1,147 photos from real shoots, the batch went from 13.37 GB to 5.78 GB.</p></li>
 <li><h3>Recompresses, doesn’t re-encode</h3><p>Smooshed works on the JPEG data already in the file instead of decoding to pixels and saving again, so it adds no extra generation loss.</p></li>
-<li><h3>Keeps your metadata</h3><p>Orientation, EXIF, XMP, IPTC, and color profiles carry over byte for byte.</p></li>
+<li><h3>Keeps your metadata</h3><p>Orientation, EXIF, XMP, IPTC, and color profiles carry over byte for byte. The one exception is a C2PA content credential: it signs the original file, so it would no longer check out and Smooshed removes it. What the credential said about how the photo was made, such as generative AI, is written to the XMP instead.</p></li>
 <li><h3>Won’t compress twice</h3><p>Photos already processed by Smooshed or JPEGmini are only repacked losslessly, so running a batch again doesn’t stack quality loss.</p></li>
 <li><h3>Works from Lightroom and Finder</h3><p>Set Smooshed as Lightroom Classic’s <strong>After Export</strong> app, or use Finder’s <strong>Open With</strong>, and photos are compressed where they are.</p></li>
 </ul>
