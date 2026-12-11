@@ -112,3 +112,11 @@ Deliberately not shown: the Decks Pro sheet, trial or pricing screens, the free-
 - **Story example** (`oct09-story`): `scripts/render_decks_story.swift` with IngestSocialKit at `1c2d23f`. Example26 on a 9:16 soft background with a white border. The page is rendered once without text, the bottom of the white border is found in that render, and the title (“Saturday at the park.”, Georgia Italic) is centered between it and the bottom edge, so it never overlaps the photo. It replaces `oct06-story` (“October, in color.” in Helvetica on the photo); the old file stays at its URL.
 
 The photo-led homepage uses web-sized copies of Brian’s bundled Tutorial/Coastline.jpg alongside the existing oct06-panorama exports. The Aura crop comparison uses the entire Tutorial/Example24.jpg for both the fill and fit views and the native oct06-next-aura-pair export for the pair. The smaller aura-pairs-ipad.webp is derived from build154-aura-framed-pad-3-groups.webp.
+
+## Build 175: iPhone Duo — December 11, 2026
+
+`build175-duo-open-editor.webp` (2853 × 2007, inner display, landscape) and `build175-duo-closed-editor.webp` (1398 × 2034, outer display, portrait) are unmodified screenshots of Decks 1.0.2 build 175 (`decks-iphone-duo` at `ca46963c`) on the iPhone Duo simulator (iOS 27.2). The app was launched with a fresh `--social-probe-run` store and no demo project. The simulator's Photos library was seeded with `simctl addmedia` using Brian's tutorial photos Bridge, Coastline, Coffee, Burger and Example01 to Example08; the two projects shown are Singles & Threes and Singles & Pairs made from them. The status bar was normalized to 9:41 by the capture tool. The App Store's five iPhone Duo screenshots come from the same session.
+
+`build175-framed-duo-*` wrap those captures with frames-cli v1.6.1 (commit a11e790) and its iPhone Duo bezels in Night Sky: iPhone Duo Inner Landscape and iPhone Duo Outer Portrait. No screenshot is resampled or rotated. `scripts/build_decks_build175_assets.py` packages the four files and records sizes and SHA-256 hashes in oct06-assets.json.
+
+`scripts/build_product_previews.py` currently stops on the App Store badge SVG, so the responsive variants for these two images were made with its own `build()` function and the same attributes, and `responsive/manifest.json` was updated to match.

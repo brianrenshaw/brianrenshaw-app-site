@@ -2556,6 +2556,66 @@
       "device": "iPhone 17 Pro Portrait Silver",
       "presentation": "Apple Frames bezel reused from oct06-framed-phone-camera.webp: the screen pixels that matched oct06-phone-camera.webp exactly (98.7% of the screen) were replaced with this capture; bezel pixels kept; no resampling.",
       "frameBaseSha256": "327ced31ca3fc3d69dc16277d13cf5e8a1f6774d8fc7078c1a2021d397c35af7"
+    },
+    {
+      "file": "build175-duo-open-editor.webp",
+      "kind": "native-screenshot",
+      "width": 2853,
+      "height": 2007,
+      "source": "duo-inner-editor.png",
+      "sourceSha256": "758c6df1e1346bc495dbeb5c28d9d86346b11cc8398f0b3876d73bd31258bf4b",
+      "sha256": "672ccd403f6c0db9884bfd05ef891a9dfadc8cb8a27efb3033fef2c35f52fd46",
+      "build": 175,
+      "sourceCommit": "ca46963c",
+      "device": "iPhone Duo (simulator, iOS 27.2)",
+      "annotation": "Inner display, landscape: editor with the Frame tool; Singles & Threes project",
+      "transformation": "lossless WebP; decoded pixels equal the capture"
+    },
+    {
+      "file": "build175-framed-duo-open-editor.webp",
+      "kind": "native-screenshot-device-presentation",
+      "width": 2985,
+      "height": 2139,
+      "source": "build175-duo-open-editor.webp",
+      "sourceSha256": "bd4eccffe5572431dc6bd8dd216b714ead8da5bf7099001efbed79f8e5610ef4",
+      "sha256": "7415a818d87fc32fe47980fb53c76de5b378eb4d0a4f2869c6bba512637de142",
+      "build": 175,
+      "sourceCommit": "ca46963c",
+      "framingTool": "https://github.com/viticci/frames-cli",
+      "framingVersion": "frames v1.6.1 (a11e790)",
+      "device": "iPhone Duo Inner Landscape",
+      "color": "Night Sky",
+      "presentation": "Original capture with device bezel and hardware mask; no rotation."
+    },
+    {
+      "file": "build175-duo-closed-editor.webp",
+      "kind": "native-screenshot",
+      "width": 1398,
+      "height": 2034,
+      "source": "duo-outer-editor.png",
+      "sourceSha256": "5c276af2eed61598108996467bb6c17a3c8b446cddb25761a651261116c00ede",
+      "sha256": "2636a232ecc4e5912311b5a32ca34c9a2418bc71964562d46dbe4f2a8a48f990",
+      "build": 175,
+      "sourceCommit": "ca46963c",
+      "device": "iPhone Duo (simulator, iOS 27.2)",
+      "annotation": "Outer display, portrait: editor with the Layout tool; Singles & Pairs project",
+      "transformation": "lossless WebP; decoded pixels equal the capture"
+    },
+    {
+      "file": "build175-framed-duo-closed-editor.webp",
+      "kind": "native-screenshot-device-presentation",
+      "width": 1531,
+      "height": 2138,
+      "source": "build175-duo-closed-editor.webp",
+      "sourceSha256": "edf9989d2985015260c09cc0bd9d95cb0ef91eab6849e28d4781c49113ce1799",
+      "sha256": "c43fbde3ed1232bcc37d5a662bfe2d04bae957841c3fd9b3097239c29baa44b7",
+      "build": 175,
+      "sourceCommit": "ca46963c",
+      "framingTool": "https://github.com/viticci/frames-cli",
+      "framingVersion": "frames v1.6.1 (a11e790)",
+      "device": "iPhone Duo Outer Portrait",
+      "color": "Night Sky",
+      "presentation": "Original capture with device bezel and hardware mask; no rotation."
     }
   ]
 }

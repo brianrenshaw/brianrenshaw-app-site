@@ -1,7 +1,7 @@
 {
-  "original_bytes": 51562502,
-  "fallback_bytes": 6973564,
-  "distinct_images": 50,
+  "original_bytes": 55434058,
+  "fallback_bytes": 7127412,
+  "distinct_images": 52,
   "quality": 90,
   "images": {
     "decks/assets/build148-design-gear-band.webp": [
@@ -253,6 +253,17 @@
     "decks/assets/oct09-story.webp": [
       "decks/assets/responsive/oct09-story-b984aeeb4e-480.webp",
       "decks/assets/responsive/oct09-story-b984aeeb4e-909.webp"
+    ],
+    "decks/assets/build175-framed-duo-open-editor.webp": [
+      "decks/assets/responsive/build175-framed-duo-open-editor-7415a818d8-480.webp",
+      "decks/assets/responsive/build175-framed-duo-open-editor-7415a818d8-960.webp",
+      "decks/assets/responsive/build175-framed-duo-open-editor-7415a818d8-1600.webp",
+      "decks/assets/responsive/build175-framed-duo-open-editor-7415a818d8-2400.webp"
+    ],
+    "decks/assets/build175-framed-duo-closed-editor.webp": [
+      "decks/assets/responsive/build175-framed-duo-closed-editor-c43fbde3ed-480.webp",
+      "decks/assets/responsive/build175-framed-duo-closed-editor-c43fbde3ed-960.webp",
+      "decks/assets/responsive/build175-framed-duo-closed-editor-c43fbde3ed-1531.webp"
     ]
   }
 }
