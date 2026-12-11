@@ -87,7 +87,11 @@ The Mobbin-informed homepage retains “Apps and tools by Brian Renshaw.” and 
 
 ### Folio
 
-**Headline:** Your HTML reports and dashboards, available offline.
+**Positioning:** An offline HTML viewer, the same words as the App Store name, Folio: Offline HTML Viewer. Since December 11, 2026, at Brian’s request, the page title reads “Folio | Offline HTML viewer for iPhone and iPad,” and the headline and homepage card use the same phrase, so the site and the store read as one app.
+
+**Headline:** An offline HTML viewer for your reports and dashboards.
+
+**Homepage card:** An offline HTML viewer for your reports and dashboards.
 
 **Supporting copy:** Save HTML reports and dashboards from work or AI chats. Open and use them offline on your iPhone or iPad.
 
