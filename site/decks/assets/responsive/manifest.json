@@ -1,6 +1,6 @@
 {
-  "original_bytes": 55242414,
-  "fallback_bytes": 6744190,
+  "original_bytes": 54207396,
+  "fallback_bytes": 6687656,
   "distinct_images": 52,
   "quality": 90,
   "images": {
@@ -24,11 +24,11 @@
       "decks/assets/responsive/build148-design-wall-label-1be63d6484-960.webp",
       "decks/assets/responsive/build148-design-wall-label-1be63d6484-1080.webp"
     ],
-    "decks/assets/build175-framed-pad-editor.webp": [
-      "decks/assets/responsive/build175-framed-pad-editor-8238ca96cd-480.webp",
-      "decks/assets/responsive/build175-framed-pad-editor-8238ca96cd-960.webp",
-      "decks/assets/responsive/build175-framed-pad-editor-8238ca96cd-1600.webp",
-      "decks/assets/responsive/build175-framed-pad-editor-8238ca96cd-2400.webp"
+    "decks/assets/build175-framed-pad-details-card.webp": [
+      "decks/assets/responsive/build175-framed-pad-details-card-0314b407e6-480.webp",
+      "decks/assets/responsive/build175-framed-pad-details-card-0314b407e6-960.webp",
+      "decks/assets/responsive/build175-framed-pad-details-card-0314b407e6-1600.webp",
+      "decks/assets/responsive/build175-framed-pad-details-card-0314b407e6-2400.webp"
     ],
     "decks/assets/build175-framed-phone-builder.webp": [
       "decks/assets/responsive/build175-framed-phone-builder-b519791c36-480.webp",
@@ -41,33 +41,30 @@
       "decks/assets/responsive/build175-framed-phone-designs-e800fc8b02-1318.webp"
     ],
     "decks/assets/build175-framed-phone-details-card.webp": [
-      "decks/assets/responsive/build175-framed-phone-details-card-8a47a417bd-480.webp",
-      "decks/assets/responsive/build175-framed-phone-details-card-8a47a417bd-960.webp",
-      "decks/assets/responsive/build175-framed-phone-details-card-8a47a417bd-1318.webp"
+      "decks/assets/responsive/build175-framed-phone-details-card-e60d581d8b-480.webp",
+      "decks/assets/responsive/build175-framed-phone-details-card-e60d581d8b-960.webp",
+      "decks/assets/responsive/build175-framed-phone-details-card-e60d581d8b-1318.webp"
     ],
     "decks/assets/build175-framed-phone-stamp-date.webp": [
-      "decks/assets/responsive/build175-framed-phone-stamp-date-ae4e1e54e7-480.webp",
-      "decks/assets/responsive/build175-framed-phone-stamp-date-ae4e1e54e7-960.webp",
-      "decks/assets/responsive/build175-framed-phone-stamp-date-ae4e1e54e7-1318.webp"
+      "decks/assets/responsive/build175-framed-phone-stamp-date-7211676d6b-480.webp",
+      "decks/assets/responsive/build175-framed-phone-stamp-date-7211676d6b-960.webp",
+      "decks/assets/responsive/build175-framed-phone-stamp-date-7211676d6b-1318.webp"
     ],
     "decks/assets/build175-framed-phone-stamp.webp": [
-      "decks/assets/responsive/build175-framed-phone-stamp-3ec395271c-480.webp",
-      "decks/assets/responsive/build175-framed-phone-stamp-date-ae4e1e54e7-480.webp",
-      "decks/assets/responsive/build175-framed-phone-stamp-date-ae4e1e54e7-960.webp",
-      "decks/assets/responsive/build175-framed-phone-stamp-3ec395271c-960.webp",
-      "decks/assets/responsive/build175-framed-phone-stamp-3ec395271c-1318.webp",
-      "decks/assets/responsive/build175-framed-phone-stamp-date-ae4e1e54e7-1318.webp"
+      "decks/assets/responsive/build175-framed-phone-stamp-a6da87bdb6-480.webp",
+      "decks/assets/responsive/build175-framed-phone-stamp-a6da87bdb6-960.webp",
+      "decks/assets/responsive/build175-framed-phone-stamp-a6da87bdb6-1318.webp"
     ],
     "decks/assets/build175-framed-phone-templates.webp": [
       "decks/assets/responsive/build175-framed-phone-templates-362631e601-480.webp",
       "decks/assets/responsive/build175-framed-phone-templates-362631e601-960.webp",
       "decks/assets/responsive/build175-framed-phone-templates-362631e601-1318.webp"
     ],
-    "decks/assets/build148-mac-smart-builder.webp": [
-      "decks/assets/responsive/build148-mac-smart-builder-f2131dd5fe-480.webp",
-      "decks/assets/responsive/build148-mac-smart-builder-f2131dd5fe-960.webp",
-      "decks/assets/responsive/build148-mac-smart-builder-f2131dd5fe-1600.webp",
-      "decks/assets/responsive/build148-mac-smart-builder-f2131dd5fe-2400.webp"
+    "decks/assets/build175-mac-smart-builder.webp": [
+      "decks/assets/responsive/build175-mac-smart-builder-43d97e1333-480.webp",
+      "decks/assets/responsive/build175-mac-smart-builder-43d97e1333-960.webp",
+      "decks/assets/responsive/build175-mac-smart-builder-43d97e1333-1600.webp",
+      "decks/assets/responsive/build175-mac-smart-builder-43d97e1333-2400.webp"
     ],
     "decks/assets/build148-stamp-clean.webp": [
       "decks/assets/responsive/build148-stamp-clean-abe4ab2ec4-480.webp",
@@ -84,11 +81,11 @@
       "decks/assets/responsive/build148-stamp-typewriter-sideways-a656878aea-960.webp",
       "decks/assets/responsive/build148-stamp-typewriter-sideways-a656878aea-1080.webp"
     ],
-    "decks/assets/build154-framed-mac-home.webp": [
-      "decks/assets/responsive/build154-framed-mac-home-2d20b3fe00-480.webp",
-      "decks/assets/responsive/build154-framed-mac-home-2d20b3fe00-960.webp",
-      "decks/assets/responsive/build154-framed-mac-home-2d20b3fe00-1600.webp",
-      "decks/assets/responsive/build154-framed-mac-home-2d20b3fe00-2400.webp"
+    "decks/assets/build175-framed-mac-home.webp": [
+      "decks/assets/responsive/build175-framed-mac-home-83730279da-480.webp",
+      "decks/assets/responsive/build175-framed-mac-home-83730279da-960.webp",
+      "decks/assets/responsive/build175-framed-mac-home-83730279da-1600.webp",
+      "decks/assets/responsive/build175-framed-mac-home-83730279da-2400.webp"
     ],
     "decks/assets/build175-framed-pad-home.webp": [
       "decks/assets/responsive/build175-framed-pad-home-4e04dd48b8-480.webp",

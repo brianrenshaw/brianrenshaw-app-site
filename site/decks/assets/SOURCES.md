@@ -119,26 +119,32 @@ The photo-led homepage uses web-sized copies of Brian’s bundled Tutorial/Coast
 
 `build175-framed-duo-*` wrap those captures with frames-cli v1.6.1 (commit a11e790) and its iPhone Duo bezels in Night Sky: iPhone Duo Inner Landscape and iPhone Duo Outer Portrait. No screenshot is resampled or rotated. `scripts/build_decks_build175_assets.py` packages the four files and records sizes and SHA-256 hashes in oct06-assets.json.
 
-### iPhone and iPad, same build and photos
+### Every device, same build and photos
 
-The homepage's nine iPhone and two iPad figures were recaptured from build 175 in the same session so every device shows the same app and photos. `build175-phone-*` (1206 × 2622) are from the iPhone 18 Pro simulator and `build175-pad-*` (2752 × 2064) from the iPad Pro 13-inch (M5) simulator, both iOS 27.2, each with a fresh `--social-probe-run` store, the same seeded tutorial photos, and the status bar normalized to 9:41. The project in every capture is Singles & Pairs made from six of those photos: the coastline, the bridge, the autumn hillside, the horses, the coffee board and the blue cup. For `build175-phone-templates` that smart layout was saved from Build Your Own. For `build175-phone-details-card` Camera Details was turned on and Under chosen for the first photo; it was turned off again before the stamp captures, which show the Digital stamp on the Bridge page with its own capture date. Camera Details and the stamp styles carry the app's own PRO labels; that is unmodified app UI.
+Every iPhone, iPad and Mac screenshot on the Decks site (homepage, guide pages, the Aura page, and the Decks slide on the apps homepage) was recaptured from build 175 on December 11, 2026 so all of them show the same app and photos as the iPhone Duo and App Store screenshots.
 
-`build175-framed-phone-*` use the frames-cli iPhone 18 Pro Portrait bezel in Silver and `build175-framed-pad-*` its iPad Pro 2024 13 Landscape bezel. They replace these files on the homepage, which stay published at their URLs for existing links and the guide pages:
+- **iPhone** (`build175-phone-*`, 1206 × 2622): iPhone 18 Pro simulator, iOS 27.2. **iPad** (`build175-pad-*`, 2752 × 2064): iPad Pro 13-inch (M5) simulator, iOS 27.2. Each launch used a fresh `--social-probe-run` store, the same seeded tutorial photos, and a status bar normalized to 9:41. The iPad simulator's library also holds Apple's sample photos; none was chosen and none appears in a capture.
+- The smart layout captures (home, pages, layout-groups, layout-panel, builder, templates, stamp, stamp-date) use Singles & Pairs with six of the seeded photos: the coastline, the bridge, the autumn hillside, the horses, the coffee board and the blue cup. `phone-templates` shows that smart layout saved from Build Your Own. The stamp captures show the Digital stamp on the bridge page with its own capture date.
+- The camera details captures (`phone-details-card`, `pad-details-card`) start from the Gear Band design on Home with the bridge photo, as build 148's did with Example27. Camera Details and the Film stamp carry the app's own PRO labels; that is unmodified app UI.
+- The Aura steps (`pad-aura-1-frame`, `-3-groups`, `-4-swap-selected`, `-5-swapped`) choose Aura Carver in All Destinations, start Smart Layout with the bridge, horses, coffee board, blue cup and coastline, then swap the horses with the coffee board. `aura-pairs-ipad-build175.webp` is the framed groups step at 1100 px wide (lossy, quality 90), as `aura-pairs-ipad.webp` was.
+- **Mac** (`build175-mac-*`): the DecksMac Debug build from the same commit, launched with `--social-probe-run` and an unused UUID so it opened an empty isolated store, window set to 1240 × 852 points, captured with `screencapture -o -l <window>`. `mac-smart-builder` is the capture of the New Smart Layout sheet, which includes the window behind it. `mac-frame-menu` is the Add a Photo Frame sheet from Settings › Destinations, cropped to the sheet (1040 × 1120), with Aura Walden checked; nothing was saved. Only the built-in sample photographs are visible.
+- **Device presentations** (`build175-framed-*`): frames-cli v1.6.1 with iPhone 18 Pro Portrait in Silver, iPad Pro 2024 13 Landscape, and MacBook Pro M5 14 in Silver. Mac windows are first centered on a neutral 3024 × 1964 screen (`#e4e3df`), as before. `scripts/build_decks_build175_assets.py` packages every file and records sizes and SHA-256 hashes in oct06-assets.json.
+
+They replace these files, which stay published at their URLs for existing links:
 
 | Replaced | By |
 | --- | --- |
-| `build154-phone-home` | `build175-phone-home` |
+| `build154-phone-home`, `-pages`, `-layout-panel`, `-threads` | `build175-phone-home`, `-pages`, `-layout-panel`, `-threads` |
+| `build154-phone-split` | `build175-phone-pages` (the same screen: the shared page selected, with Split Page and Join with Next) |
 | `build159-phone-layout-groups` | `build175-phone-layout-groups` |
-| `build148-phone-builder` | `build175-phone-builder` |
-| `build154-pad-home` | `build175-pad-home` |
-| `build148-phone-details-card` | `build175-phone-details-card` |
-| `build148-phone-designs` | `build175-phone-designs` |
-| `build148-phone-stamp` | `build175-phone-stamp` |
-| `build148-phone-stamp-date` | `build175-phone-stamp-date` |
-| `build154-phone-pages` | `build175-phone-pages` |
-| `build148-phone-templates` | `build175-phone-templates` |
-| `build148-pad-details-card` | `build175-pad-editor` (the Frame tool, not camera details) |
+| `build148-phone-builder`, `-templates`, `-designs`, `-details-card`, `-stamp`, `-stamp-date` | `build175-phone-*` with the same names |
+| `build154-pad-home`, `-threads`; `build148-pad-details-card` | `build175-pad-home`, `-threads`, `-details-card` |
+| `build154-aura-pad-1-frame`, `-3-groups`, `-4-swap-selected`, `-5-swapped` | `build175-pad-aura-*` with the same names |
+| `aura-pairs-ipad` | `aura-pairs-ipad-build175` |
+| `build154-mac-home`, `build148-mac-smart-builder`, `build132-mac-frame-menu` | `build175-mac-home`, `-mac-smart-builder`, `-mac-frame-menu` |
 
-The new camera details capture shows Styles and Placement only, so its caption changed from “Placement, size, and which details show.” to “Saved styles and where the details sit.” The Stamp capture shows the Date, Time and Place lines; Note is below the fold.
+Captions and alt text are unchanged from before the recapture. The guide pages are regenerated from `docs/decks/articles.json` with `scripts/build_decks_docs.py`.
+
+Still older, on purpose: `oct08-smart-phone-share-aura` is Brian's real iPhone share sheet showing the Aura app, which the simulator does not have. The social cards and the `oct06-*`, `oct09-*` and `build148-design-*`/`build148-stamp-*` images are exported pages, not screenshots of the app.
 
 `scripts/build_product_previews.py` currently stops on the App Store badge SVG, so the responsive variants for the build 175 images were made with its own `build()` function and the same attributes, and their entries in `responsive/manifest.json` were swapped by hand.

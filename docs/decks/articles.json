@@ -17,8 +17,8 @@
     ],
     "shots": [
      [
-      "build154-framed-phone-home.webp",
-      "build154-phone-home.webp",
+      "build175-framed-phone-home.webp",
+      "build175-phone-home.webp",
       "Home on iPhone: destination choices, smart layouts, and layouts."
      ]
     ]
@@ -36,13 +36,13 @@
     ],
     "shots": [
      [
-      "build154-framed-phone-pages.webp",
-      "build154-phone-pages.webp",
+      "build175-framed-phone-pages.webp",
+      "build175-phone-pages.webp",
       "Every page on one screen, with the page strip and tools."
      ],
      [
-      "build154-framed-phone-layout-panel.webp",
-      "build154-phone-layout-panel.webp",
+      "build175-framed-phone-layout-panel.webp",
+      "build175-phone-layout-panel.webp",
       "The Layout panel with Photos per Page."
      ]
     ]
@@ -57,8 +57,8 @@
     ],
     "shots": [
      [
-      "build154-framed-phone-split.webp",
-      "build154-phone-split.webp",
+      "build175-framed-phone-pages.webp",
+      "build175-phone-pages.webp",
       "Select a shared page to split it or join it with the next page."
      ]
     ]
@@ -80,8 +80,8 @@
    }
   ],
   "shot": [
-   "build154-framed-mac-home.webp",
-   "build154-mac-home.webp",
+   "build175-framed-mac-home.webp",
+   "build175-mac-home.webp",
    "Home on Mac."
   ],
   "source": "Checked against Decks source 2481132 (iOS build 171, Mac build 170, the App Store 1.0 release) on November 27, 2026. Earlier: Decks source 42c30ae (build 148): SocialHome.swift (destination chips, Home sections, context menus), SocialStartFlow.swift (pagesScreen, toolSections, photosPerPage, pagesStrip, pageActions), SocialStartPage.swift, Mac/DecksLayoutBuilder.swift, Mac/DecksRootView.swift, Mac/DecksHelpContent.swift. Removed screenshots of the pre-148 start screens (oct06-framed-builder, build132-mac-builder). NEEDS-SHOT: iPhone Home with destination chips, Smart layouts and Layouts rows. NEEDS-SHOT: iPhone start screen after choosing photos, with the page strip, “5 photos · 3 pages” title and the Layout panel open showing Photos per Page. NEEDS-SHOT: Mac Home and the Mac one-screen start with Split Page and Join with Next.",
@@ -129,8 +129,8 @@
   ],
   "ipadShots": [
    [
-    "build154-framed-pad-home.webp",
-    "build154-pad-home.webp",
+    "build175-framed-pad-home.webp",
+    "build175-pad-home.webp",
     "Home on iPad, with your library in the sidebar."
    ]
   ]
@@ -150,8 +150,8 @@
     ],
     "shots": [
      [
-      "build154-aura-framed-pad-1-frame.webp",
-      "build154-aura-pad-1-frame.webp",
+      "build175-framed-pad-aura-1-frame.webp",
+      "build175-pad-aura-1-frame.webp",
       "Aura Carver chosen on Home, with Smart Layout first under Frame layouts."
      ]
     ]
@@ -166,8 +166,8 @@
     ],
     "shots": [
      [
-      "build154-aura-framed-pad-3-groups.webp",
-      "build154-aura-pad-3-groups.webp",
+      "build175-framed-pad-aura-3-groups.webp",
+      "build175-pad-aura-3-groups.webp",
       "The Layout panel shows the vertical pairs and the horizontal photo."
      ]
     ]
@@ -182,13 +182,13 @@
     ],
     "shots": [
      [
-      "build154-aura-framed-pad-4-swap-selected.webp",
-      "build154-aura-pad-4-swap-selected.webp",
+      "build175-framed-pad-aura-4-swap-selected.webp",
+      "build175-pad-aura-4-swap-selected.webp",
       "Tap a photo to move it."
      ],
      [
-      "build154-aura-framed-pad-5-swapped.webp",
-      "build154-aura-pad-5-swapped.webp",
+      "build175-framed-pad-aura-5-swapped.webp",
+      "build175-pad-aura-5-swapped.webp",
       "Tap another photo to swap them."
      ]
     ]
@@ -282,21 +282,21 @@
     ],
     "shots": [
      [
-      "build148-framed-phone-builder.webp",
-      "build148-phone-builder.webp",
+      "build175-framed-phone-builder.webp",
+      "build175-phone-builder.webp",
       "Preview a smart layout with your own photos."
      ],
      [
-      "build148-framed-phone-templates.webp",
-      "build148-phone-templates.webp",
+      "build175-framed-phone-templates.webp",
+      "build175-phone-templates.webp",
       "A saved smart layout in Templates."
      ]
     ]
    }
   ],
   "shot": [
-   "build148-framed-mac-smart-builder.webp",
-   "build148-mac-smart-builder.webp",
+   "build175-framed-mac-smart-builder.webp",
+   "build175-mac-smart-builder.webp",
    "New Smart Layout on Mac."
   ],
   "source": "Checked against Decks source 2481132 (iOS build 171, Mac build 170, the App Store 1.0 release) on November 27, 2026. Earlier: Decks source 42c30ae (build 148): SocialSmartLayoutBuilder.swift (Page, Photos, Look, Camera Details sections; Preview With Samples | My Photos; Choose Others; Save naming alert), SocialHome.swift (Build Your Own card, Edit Smart Layout context menu), SocialTemplateGallery.swift (Smart Layout / New Smart Layout, Smart Layouts section), Mac/DecksSmartLayoutBuilder.swift, Mac/DecksLibrary.swift, Mac/DecksLayoutBuilder.swift. NEEDS-SHOT: iPhone New Smart Layout builder showing the sample pages, Preview With, and the Photos rules. NEEDS-SHOT: Mac New Smart Layout builder.",
@@ -536,8 +536,8 @@
     ],
     "shots": [
      [
-      "build148-framed-phone-designs.webp",
-      "build148-phone-designs.webp",
+      "build175-framed-phone-designs.webp",
+      "build175-phone-designs.webp",
       "Camera details designs on Home."
      ]
     ]
@@ -552,8 +552,8 @@
     ],
     "shots": [
      [
-      "build148-framed-phone-details-card.webp",
-      "build148-phone-details-card.webp",
+      "build175-framed-phone-details-card.webp",
+      "build175-phone-details-card.webp",
       "The camera details card: Styles, Placement, Size, and Shows."
      ]
     ]
@@ -641,8 +641,8 @@
   ],
   "ipadShots": [
    [
-    "build148-framed-pad-details-card.webp",
-    "build148-pad-details-card.webp",
+    "build175-framed-pad-details-card.webp",
+    "build175-pad-details-card.webp",
     "Camera details on iPad, with the controls beside the canvas."
    ]
   ]
@@ -663,8 +663,8 @@
     ],
     "shots": [
      [
-      "build148-framed-phone-stamp.webp",
-      "build148-phone-stamp.webp",
+      "build175-framed-phone-stamp.webp",
+      "build175-phone-stamp.webp",
       "The Stamp panel: styles and the lines on the stamp."
      ]
     ]
@@ -689,8 +689,8 @@
     ],
     "shots": [
      [
-      "build148-framed-phone-stamp-date.webp",
-      "build148-phone-stamp-date.webp",
+      "build175-framed-phone-stamp-date.webp",
+      "build175-phone-stamp-date.webp",
       "The Date line: capture date or a custom date, and the date order."
      ]
     ]
@@ -861,8 +861,8 @@
     ],
     "shots": [
      [
-      "build154-framed-phone-threads.webp",
-      "build154-phone-threads.webp",
+      "build175-framed-phone-threads.webp",
+      "build175-phone-threads.webp",
       "With Threads chosen, Home leads with Full-Screen Panorama, Tall Panorama, and Panorama."
      ]
     ]
@@ -897,8 +897,8 @@
   ],
   "ipadShots": [
    [
-    "build154-framed-pad-threads.webp",
-    "build154-pad-threads.webp",
+    "build175-framed-pad-threads.webp",
+    "build175-pad-threads.webp",
     "Panoramas for Threads on iPad."
    ]
   ]
@@ -928,8 +928,8 @@
     ],
     "shots": [
      [
-      "build148-framed-phone-templates.webp",
-      "build148-phone-templates.webp",
+      "build175-framed-phone-templates.webp",
+      "build175-phone-templates.webp",
       "The Templates tab with Smart Layouts."
      ]
     ]
@@ -1415,8 +1415,8 @@
    }
   ],
   "shot": [
-   "build132-mac-frame-menu.webp",
-   "build132-mac-frame-menu.png",
+   "build175-mac-frame-menu.webp",
+   "build175-mac-frame-menu.webp",
    "Choose a frame model and its orientation in Destinations."
   ]
  },
