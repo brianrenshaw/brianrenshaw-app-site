@@ -87,7 +87,11 @@ The Mobbin-informed homepage retains “Apps and tools by Brian Renshaw.” and 
 
 ### Folio
 
-**Headline:** Your HTML reports and dashboards, available offline.
+**Positioning:** An offline HTML viewer, the same words as the App Store name, Folio: Offline HTML Viewer. Since December 11, 2026, at Brian’s request, the page title reads “Folio | Offline HTML viewer for iPhone and iPad,” and the headline and homepage card use the same phrase, so the site and the store read as one app.
+
+**Headline:** An offline HTML viewer for your reports and dashboards.
+
+**Homepage card:** An offline HTML viewer for your reports and dashboards.
 
 **Supporting copy:** Save HTML reports and dashboards from work or AI chats. Open and use them offline on your iPhone or iPad.
 
@@ -559,7 +563,7 @@ Added at Brian's request at `/valetnotes/`, following the Decks layout with iPho
 
 **Problem:** Some writing only needs to last a day or two, and filing each note takes longer than writing it.
 
-**Headline:** Park your notes until they’re ready to go. (Changed October 22, 2026 from “until you know where they go.”) The valet idea is the product: notes wait in a space until they are sent on or archived. Do not state a fixed number of spaces: fresh installs create four and people add more. The Mac drawer shows four at a time, and Command with a space’s number jumps to it.
+**Headline:** A place for your next thought. (Changed December 11, 2026 to match the App Store subtitle; before that “Park your notes until they’re ready to go.”, and before October 22, 2026 “until you know where they go.”) Keep the headline and the App Store subtitle the same. The valet idea is the product: notes wait in a space until they are sent on or archived. Do not state a fixed number of spaces: fresh installs create four and people add more. The Mac drawer shows four at a time, and Command with a space’s number jumps to it.
 
 **Plan:** Write it down. Leave it parked. Send it on.
 
