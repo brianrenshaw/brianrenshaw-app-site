@@ -8,3 +8,5 @@ body{font-family:ui-rounded,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-ser
 @media(max-width:760px){.wf-feature-grid{grid-template-columns:1fr;gap:20px}.wf-world-list{padding:22px}}
 
 .wf-world-details{display:grid;gap:28px}.wf-world-details figcaption{margin-top:14px;text-align:center;font-size:13px;color:var(--muted)}
+.wf-duo-shots{display:grid;grid-template-columns:1426fr 699fr;gap:32px;align-items:end}.wf-duo-shots figure{margin:0}.wf-duo-shots img{display:block;width:100%;height:auto;border-radius:22px;box-shadow:0 0 0 1px var(--line)}.wf-duo-shots figcaption{margin-top:14px;text-align:center;font-size:13px;color:var(--muted)}
+@media(max-width:760px){.wf-duo-shots{grid-template-columns:1fr;gap:24px}.wf-duo-shots .duo-closed{max-width:300px;justify-self:center}}
