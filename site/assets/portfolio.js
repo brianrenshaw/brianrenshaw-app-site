@@ -1,110 +1,159 @@
-// Filtering progressively enhances the complete, server-rendered collection.
-(() => {
-  const browser = document.querySelector('.project-browser');
-  const grid = document.querySelector('#project-grid');
-  if (!browser || !grid) return;
+const directory = document.querySelector('#apps');
+const projects = [...directory.querySelectorAll('li[data-category]')];
+const groups = [...directory.querySelectorAll('.collection')];
+const filters = [...directory.querySelectorAll('[data-filter]')];
 
-  const buttons = [...browser.querySelectorAll('[data-filter]')];
-  const projects = [...grid.querySelectorAll('[data-category]')];
-  const status = browser.querySelector('.project-count');
+function filterProjects(platform) {
+  let count = 0;
+  for (const project of projects) {
+    project.hidden = platform !== 'all' && !project.dataset.category.split(' ').includes(platform);
+    if (!project.hidden) count++;
+  }
+  for (const group of groups) {
+    group.hidden = !group.querySelector('li:not([hidden])');
+  }
+  for (const button of filters) {
+    button.setAttribute('aria-pressed', String(button.dataset.filter === platform));
+  }
+  directory.querySelector('.project-count').textContent = count + (count === 1 ? ' project' : ' projects');
+}
 
-  function filterProjects(category) {
-    let count = 0;
-    for (const project of projects) {
-      project.hidden = category !== 'all' && !project.dataset.category.split(/\s+/).includes(category);
-      if (!project.hidden) count += 1;
+for (const button of filters) {
+  button.addEventListener('click', () => filterProjects(button.dataset.filter));
+}
+filterProjects('all');
+directory.querySelector('.project-browser').hidden = false;
+
+// The list is also the no-script homepage. Use its copy and links for every key.
+const instrument = document.querySelector('.instrument');
+const banks = document.querySelector('.banks');
+const keys = document.querySelector('#keys');
+const display = document.querySelector('#display');
+const featured = projects.filter(project => project.dataset.featured)
+  .sort((a, b) => a.dataset.featured - b.dataset.featured);
+
+function makeKey(label) {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'key';
+  const span = document.createElement('span');
+  span.textContent = label;
+  button.append(span);
+  return button;
+}
+
+function press(container, selected) {
+  for (const key of container.children) {
+    key.setAttribute('aria-pressed', String(key === selected));
+  }
+}
+
+function showProject(project, key) {
+  press(keys, key);
+  const number = [...keys.children].indexOf(key) + 1;
+  const twoDigits = value => String(value).padStart(2, '0');
+  instrument.querySelector('.scale b').textContent = twoDigits(number) + ' / ' + twoDigits(keys.childElementCount);
+
+  const info = document.createElement('div');
+  info.className = 'info';
+  const name = document.createElement('h2');
+  name.textContent = project.querySelector('h4').textContent;
+  if (name.textContent.length > 14) name.className = 'wide';
+  else if (name.textContent.length > 9) name.className = 'medium';
+  info.append(name);
+  for (const part of project.querySelectorAll('p, .availability, small, .project-actions')) {
+    info.append(part.cloneNode(true));
+  }
+
+  // Only load a screenshot when its key is selected.
+  const artwork = project.querySelector('template')?.content || project.querySelector('.icon');
+  display.dataset.project = project.id;
+  if (artwork) {
+    const screen = document.createElement('div');
+    screen.className = 'screen';
+    screen.append(artwork.cloneNode(true));
+    display.replaceChildren(info, screen);
+  } else {
+    display.replaceChildren(info);
+  }
+}
+
+function showGroup(button, initial) {
+  press(banks, button);
+  const group = button.dataset.group;
+  const list = group === 'featured' ? featured : [...document.getElementById(group).querySelectorAll('li')];
+  const buttons = list.map(project => {
+    const name = project.querySelector('h4').textContent;
+    const key = makeKey(project.dataset.label || name);
+    key.dataset.app = project.id;
+    key.setAttribute('aria-controls', 'display');
+    if (project.dataset.label) key.setAttribute('aria-label', name);
+    const icon = project.querySelector('.icon')?.cloneNode(true);
+    if (icon) {
+      icon.removeAttribute('loading');
+      key.prepend(icon);
     }
-    for (const section of grid.querySelectorAll('.collection')) {
-      section.hidden = !section.querySelector('li:not([hidden])');
-    }
-    for (const button of buttons) {
-      button.setAttribute('aria-pressed', String(button.dataset.filter === category));
-    }
-    status.textContent = `${count} ${count === 1 ? 'project' : 'projects'}`;
-  }
-
-  for (const button of buttons) {
-    button.addEventListener('click', () => filterProjects(button.dataset.filter));
-  }
-
-  // Existing deep links still reveal their project after changing a filter.
-  function revealHashTarget() {
-    let id;
-    try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
-    const target = document.getElementById(id);
-    const filteredTarget = target?.closest('[data-category], .collection');
-    if (filteredTarget?.hidden || target?.matches('.collection')) {
-      filterProjects('all');
-      target.scrollIntoView({ block: 'start' });
-    }
-  }
-
-  window.addEventListener('hashchange', revealHashTarget);
-  document.querySelector('.categories')?.addEventListener('click', () => filterProjects('all'));
-  browser.hidden = false;
-})();
-
-// One featured project for each platform. Manual selection keeps that project in view.
-(() => {
-  const showcase = document.querySelector('.showcase');
-  if (!showcase) return;
-  const controls = showcase.querySelector('.switcher');
-  const slides = [...showcase.querySelectorAll('.slide')];
-  const buttons = [...controls.querySelectorAll('[data-slide]')];
-  const playback = controls.querySelector('.playback');
-  const motion = matchMedia('(prefers-reduced-motion: reduce)');
-  let playing = !motion.matches;
-  let index = 0;
-  let timer;
-  let hoveringSlide = false;
-
-  function show(next) {
-    index = next;
-    slides.forEach((slide, i) => { slide.hidden = i !== index; });
-    buttons.forEach((button, i) => button.setAttribute('aria-pressed', String(i === index)));
-  }
-
-  function schedule() {
-    clearTimeout(timer);
-    playback.textContent = playing ? 'Pause' : 'Play';
-    playback.setAttribute('aria-label', playing ? 'Pause rotation' : 'Start rotation');
-    if (!playing || document.hidden || hoveringSlide) return;
-    timer = setTimeout(() => {
-      show((index + 1) % slides.length);
-      schedule();
-    }, 7000);
-  }
-
-  buttons.forEach((button, i) => button.addEventListener('click', () => {
-    playing = false;
-    show(i);
-    schedule();
-  }));
-  playback.addEventListener('click', () => {
-    playing = !playing;
-    schedule();
+    key.addEventListener('click', () => showProject(project, key));
+    return key;
   });
-  showcase.addEventListener('focusin', event => {
-    if (event.target === playback) return;
-    playing = false;
-    schedule();
+  keys.style.setProperty('--count', list.length);
+  keys.replaceChildren(...buttons);
+  const index = Math.max(0, list.indexOf(initial));
+  showProject(list[index], buttons[index]);
+}
+
+for (const link of directory.querySelectorAll('.categories a')) {
+  const button = makeKey(link.textContent);
+  button.dataset.group = link.hash.slice(1);
+  button.setAttribute('aria-controls', 'keys');
+  banks.append(button);
+  link.addEventListener('click', () => filterProjects('all'));
+}
+for (const button of banks.children) {
+  button.addEventListener('click', () => showGroup(button));
+}
+
+// Arrow keys work within each row, while Tab can still reach every button.
+for (const row of [banks, keys]) {
+  row.addEventListener('keydown', event => {
+    if (event.altKey || event.metaKey || event.ctrlKey || event.shiftKey) return;
+    const buttons = [...row.children];
+    const current = buttons.indexOf(event.target);
+    const last = buttons.length - 1;
+    const next = {
+      ArrowLeft: current === 0 ? last : current - 1,
+      ArrowRight: current === last ? 0 : current + 1,
+      Home: 0,
+      End: last,
+    }[event.key];
+    if (next === undefined) return;
+    event.preventDefault();
+    buttons[next].focus();
+    buttons[next].click();
   });
-  slides.forEach(slide => {
-    slide.addEventListener('pointerenter', event => {
-      if (event.pointerType !== 'mouse') return;
-      hoveringSlide = true;
-      schedule();
-    });
-    slide.addEventListener('pointerleave', () => {
-      hoveringSlide = false;
-      schedule();
-    });
-  });
-  document.addEventListener('visibilitychange', schedule);
-  motion.addEventListener('change', () => {
-    if (motion.matches) playing = false;
-    schedule();
-  });
-  controls.hidden = false;
-  schedule();
-})();
+}
+
+showGroup(banks.firstElementChild);
+instrument.hidden = false;
+directory.open = false;
+
+function revealHashTarget() {
+  const hash = location.hash.slice(1);
+  const legacy = { 'show-mac': 'ingest', 'show-iphone': 'robot-health', 'show-ipad': 'decks', 'show-web': 'lankford-legends' };
+  if (Object.hasOwn(legacy, hash)) {
+    const project = document.getElementById(legacy[hash]);
+    const group = project.closest('.collection').id;
+    showGroup(banks.querySelector('[data-group="' + group + '"]'), project);
+    instrument.scrollIntoView({ block: 'start' });
+    return;
+  }
+  const target = document.getElementById(hash);
+  if (!directory.contains(target)) return;
+  if (target.closest('[hidden]')) filterProjects('all');
+  directory.open = true;
+  target.scrollIntoView({ block: 'start' });
+}
+
+document.querySelector('.skip').addEventListener('click', () => { directory.open = true; });
+window.addEventListener('hashchange', revealHashTarget);
+revealHashTarget();

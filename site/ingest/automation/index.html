@@ -34,7 +34,7 @@
 <p>For example, import All, open Tagged copies in Lightroom Classic, and reveal Untagged copies in Finder. Empty assignments are skipped with an explanation. Different actions can intentionally share photos. Targets and substitution values are fixed when import starts.</p>
 <p>Use a file-based Lightroom action for a subset. A folder-wide Lightroom step cannot honor Tagged or other subset scopes and is rejected for them; it may also include files already in the destination folder. Successful actions are recorded and do not run again when retrying unfinished work. A failed required action prevents automatic card cleanup.</p>
 
-<p>Ingest ships with three: open the copies in Lightroom Classic, reveal them in Finder, and import them into an Apple Photos album. Edit them or delete them.</p>
+<p>Ingest ships with four: open the copies in Lightroom Classic, open them in Lightroom, reveal them in Finder, and import them into an Apple Photos album. Edit them or delete them.</p>
 <div class="guide-table" tabindex="0" role="region" aria-label="Step types">
 <table role="table">
 <thead><tr role="row"><th role="columnheader" scope="col">Step</th><th role="columnheader" scope="col">What it does</th></tr></thead>
@@ -107,7 +107,7 @@
 <section id="settings-file" class="guide-section">
 <h2 id="your-settings-as-one-file">Your settings as one file</h2>
 <p>Settings, Advanced exports everything you have set up as a single <code>.ingestsettings</code> file: options, name templates, metadata presets, snippets, splits, workspaces, actions, and your keyboard shortcuts. That is the file to keep as a backup and to carry to another Mac.</p>
-<p>Importing offers two choices. <strong>Merge</strong> adds what you do not already have and leaves your own items alone. <strong>Replace</strong> makes this Mac match the file. Either way <kbd>⌘Z</kbd> puts it back, because the import is recorded as one undoable step.</p>
+<p>Importing offers two choices. <strong>Merge</strong> adds what you do not already have and leaves your own items alone. <strong>Replace</strong> makes this Mac match the file, with two exceptions: this Mac keeps its own ExifTool choice, and actions that hand photos to other apps or run outside automation are added only after you approve each one. Either way <kbd>⌘Z</kbd> puts it back, because the import is recorded as one undoable step.</p>
 <p>The file holds no photographs, but it can carry destination paths, addresses you have used, your keyword history, and the text of any scripts in your actions. Share it deliberately.</p>
 <p>Restore Defaults is next to it, and puts every page back to how Ingest shipped while keeping your favorites, your sequence number, and the marks on your photographs.</p>
 </section>

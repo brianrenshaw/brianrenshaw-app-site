@@ -547,7 +547,7 @@
     "title": "Browse, sort, and include subfolders",
     "url": "/ingest/guide/browsing/",
     "page": "Guide",
-    "keywords": " Choose  Grid, Preview, Split, or List  from the photo-view menu.  ⌘1 ,  ⌘2 , and  ⌘3  select Grid, Preview, and Split. Press  I  to cycle photo information. The inspector provides Histogram, Camera Details, Caption, Keywords, and Location; choose and reorder its sections in Settings → Sidebar Information. \n Fast RAW previews  Ingest reads the camera’s embedded JPEG for fast RAW browsing. Preview size and resolution depend on the camera and recording mode. \n No import is needed to browse. If no usable preview exists, Ingest renders the selected photo and caches it; the first render takes longe",
+    "keywords": " Choose  Grid, Preview, Split, or List  from the photo-view menu.  ⌘1 ,  ⌘2 , and  ⌘3  select Grid, Preview, and Split. Press  I  to cycle photo information. The inspector provides Histogram, Camera Details, Caption, Keywords, and Location; choose and reorder its sections in Settings → Photo Info. \n Fast RAW previews  Ingest reads the camera’s embedded JPEG for fast RAW browsing. Preview size and resolution depend on the camera and recording mode. \n No import is needed to browse. If no usable preview exists, Ingest renders the selected photo and caches it; the first render takes longer. \n   In",
     "hint": "Guide"
   },
   {
@@ -643,7 +643,7 @@
     "title": "RAW histogram and preview comparison",
     "url": "/ingest/guide/raw-histogram/",
     "page": "Guide",
-    "keywords": "   Two renderings of the same exposure; this view is separate from the sensor histogram.  \n\n Choose the sensor histogram  The inspector starts with a tone histogram of the displayed preview. In Settings → Sidebar Information, choose the sensor histogram for supported RAW files. Supported Bayer and X-Trans sensor data, including DNG files with these mosaics, is read directly with black levels subtracted. White balance, demosaic, and rendering tone curves do not affect this histogram. \n Read channels and scale  RGB curves remain visible by default. Use  Combined / RGB / R / G / B  to combine cur",
+    "keywords": "   Two renderings of the same exposure; this view is separate from the sensor histogram.  \n\n Choose the sensor histogram  The inspector starts with a tone histogram of the displayed preview. In Settings → Photo Info, choose the sensor histogram for supported RAW files. Supported Bayer and X-Trans sensor data, including DNG files with these mosaics, is read directly with black levels subtracted. White balance, demosaic, and rendering tone curves do not affect this histogram. \n Read channels and scale  RGB curves remain visible by default. Use  Combined / RGB / R / G / B  to combine curves or is",
     "hint": "Guide"
   },
   {
@@ -659,7 +659,7 @@
     "title": "Metadata",
     "url": "/ingest/guide/metadata/",
     "page": "Guide",
-    "keywords": " Photo Info keeps Caption, Keywords, and Location close at hand. Its menu opens the full IPTC editor when you need specialized fields. Choose and reorder sidebar fields in Settings → Sidebar Information. Ingest writes supported rendered files directly and uses XMP sidecars for proprietary RAW files. Export a JPEG with metadata and GPS included for apps such as Apple Photos that may not read RAW sidecars. \n  Location  accepts address/place search, decimal latitude and longitude, an Apple Maps link containing coordinates, or just city and state. Camera location describes where you stood and can ",
+    "keywords": " Photo Info keeps Caption, Keywords, and Location close at hand. Its menu opens the full IPTC editor when you need specialized fields. Choose and reorder sidebar fields in Settings → Photo Info. Ingest writes supported rendered files directly and uses XMP sidecars for proprietary RAW files. Export a JPEG with metadata and GPS included for apps such as Apple Photos that may not read RAW sidecars. \n  Location  accepts address/place search, decimal latitude and longitude, an Apple Maps link containing coordinates, or just city and state. Camera location describes where you stood and can set the G",
     "hint": "Guide"
   },
   {
@@ -835,7 +835,7 @@
     "title": "Updates",
     "url": "/ingest/support/updates/",
     "page": "Support",
-    "keywords": " Choose Ingest, then Check for Updates. Automatic checking is off until you turn it on in Settings, General. An update is only installed if it carries a signature made with my key. \n What each version changed is in the  release notes . Update checks omit hardware profiling; the host receives normal connection information. The  privacy page  says exactly what does and does not leave the machine. ",
+    "keywords": " Choose Ingest, then Check for Updates. Ingest checks for updates automatically; turn off Check for updates automatically in Settings → General to stop it. An update is only installed if it carries a signature made with my key. \n What each version changed is in the  release notes . Update checks omit hardware profiling; the host receives normal connection information. The  privacy page  says exactly what does and does not leave the machine. ",
     "hint": "Support"
   },
   {
@@ -899,7 +899,7 @@
     "title": "Fujifilm Recipe is missing or incomplete",
     "url": "/ingest/support/fujifilm-support/",
     "page": "Support",
-    "keywords": " Select one supported Fujifilm JPEG, or a RAW + JPEG pair with a qualifying JPEG companion. The recipe section uses recorded JPEG camera settings; a RAW file alone does not qualify for this tool. Check Settings → Sidebar Information if the section is hidden.  Missing settings are omitted. Ingest does not guess a custom recipe name. Previously saved notes can differ from the detected settings; Use Camera Settings restores the detected draft while editing. Copy and Export produce reference text, not a camera-installable profile.  Fujifilm recipe guide →  ",
+    "keywords": " Select one supported Fujifilm JPEG, or a RAW + JPEG pair with a qualifying JPEG companion. The recipe section uses recorded JPEG camera settings; a RAW file alone does not qualify for this tool. Check Settings → Photo Info if the section is hidden.  Missing settings are omitted. Ingest does not guess a custom recipe name. Previously saved notes can differ from the detected settings; Use Camera Settings restores the detected draft while editing. Copy and Export produce reference text, not a camera-installable profile.  Fujifilm recipe guide →  ",
     "hint": "Support"
   },
   {

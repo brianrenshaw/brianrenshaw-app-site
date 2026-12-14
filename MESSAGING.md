@@ -34,16 +34,19 @@ Since October 8, 2026, there is no dashed placeholder card. Spreadsheet Tools, t
 
 Since October 8, 2026, at Brian’s request, the homepage intro, About section, and share image do not present AI as how the projects are made. The intro reads “Apps and projects for photography, reading, good meals, baseball, and everyday tasks.” Product copy may still name AI where it describes what a product does, such as Folio opening files saved from AI chats.
 
-## Homepage index, December 7, 2026
+## Homepage index, December 14, 2026
 
-The numbered list above and the “More projects” card grid describe an earlier homepage. The current homepage is a project index in four collections, with a platform carousel above it; there is no featured card pair and no Spreadsheet Tools strip, so the even-count rule above no longer applies. The filter status line counts every project: **18 projects** since Robot Memos was added. The order inside each collection, as built:
+The homepage opens with Brian’s name and the project keys. Keep the introduction free of personal greetings. Give each project a short, specific tagline followed by a separate line for availability, then the applicable links. The featured keys are Ingest, Decks, Faded Recipes, Nearabout, CodeShot, and Brian Renshaw Media.
+
+The keys and the full directory share **24 projects** in five collections. Platform filters apply to the directory. The numbered order and featured pair above describe a previous homepage.
 
 - **Photography tools:** Ingest, Decks, Smooshed, Walkthrough.
 - **Everyday apps:** Nearabout, Reading Habit, Where Do We Eat, Who’s First?, Robot Health, Faded Recipes, Canceled (coming soon, last).
 - **Productivity:** CodeShot, Folio, Spreadsheet Tools, Valet Notes, Robot Memos (in testing, last).
+- **Personal projects:** Newsletter, Health, and Library are private web apps. Show their addresses as text. Link the public Work & health guide at briandrenshaw.com. Brian Renshaw Media has website and App Store links. Limit White Picket to “Internal platform. iOS app pending.” with no links or screenshots.
 - **Writing:** Lankford Legends, What Did They Read?
 
-Unreleased apps sit last in their collection, after the released ones, with a status label in place of a download button and only a “Learn more” link (`data-status="coming-soon"`, `.release-status`). Canceled reads “Coming soon”; Robot Memos reads “In testing”. The share image `assets/social-projects-v15.png` still shows the older featured-pair layout and does not include Robot Health or Robot Memos; it was not rebuilt for either.
+Unreleased apps sit last in their collection with a status line and only a “Learn more” link. Canceled reads “In development for iPhone and iPad” and Robot Memos reads “In testing for iPhone”. Nearabout is available for iPhone and iPad with Mac coming soon. Valet Notes has a native Mac app. The share image `assets/social-projects-v16.png` shows the featured keys.
 
 ## Homepage presentation — October 16, 2026
 
@@ -571,7 +574,7 @@ Added at Brian's request at `/valetnotes/`, following the Decks layout with iPho
 
 **Priorities, in order:** Quick writing in named, colored spaces. Sending a note to the app where it belongs, or archiving it. The Mac drawer. Then archiving, the share extension, widgets, and Shortcuts as short supporting details.
 
-**Factual boundaries:** Valet Notes is free to download on the App Store with a seven-day free trial and a one-time $9.99 USD unlock. The native Mac app is on the App Store and requires macOS 14 or later. Don't link the TestFlight beta from the site. For one-off sends from Commands, Drafts and task sends archive the text after confirmation. One-off sends to Apple Notes, Obsidian, and Quick Draft keep the text in its space. Quick Draft needs Quick Draft Pro. Automatic archiving defaults to 14 days and can be 7, 30, or off. Do not promise sync speed: physical cross-device iCloud acceptance was still open in the app's `VALIDATION.md` on October 22, 2026. Do not describe the archive as a backup.
+**Factual boundaries:** Valet Notes is free to download on the App Store with a fourteen-day free trial and a one-time $9.99 USD unlock. The native Mac app is on the App Store and requires macOS 14 or later. Don't link the TestFlight beta from the site. For one-off sends from Commands, Drafts and task sends archive the text after confirmation. One-off sends to Apple Notes, Obsidian, and Quick Draft keep the text in its space. Quick Draft needs Quick Draft Pro. Automatic archiving defaults to 14 days and can be 7, 30, or off. Do not promise sync speed: physical cross-device iCloud acceptance was still open in the app's `VALIDATION.md` on October 22, 2026. Do not describe the archive as a backup.
 
 
 **Use cases (Brian, October 22, 2026):** phone-call notes sent to Drafts, a running task inbox sent to a task manager at day's end, today's three things as a checklist, starting a longer piece, tracking project feedback, and collecting quotes from Safari. Position it as a companion to Drafts, Bear, Obsidian, iA Writer, and Ulysses: a place to start with a few dedicated spaces. Build 21 added Space Actions: each space sends to Drafts, Bear, Ulysses, iA Writer, Obsidian (including the daily note), its task app, or a Markdown folder, and Control–Option–Command–A runs them from any Mac app. Live Markdown hides syntax except where the cursor is. Say a send archives only after the app confirms the save; iA Writer sends are limited to 4,000 characters. The Safari quote capture is the iPhone and iPad share extension; the Mac has none.
