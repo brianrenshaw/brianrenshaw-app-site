@@ -34,16 +34,19 @@ Since October 8, 2026, there is no dashed placeholder card. Spreadsheet Tools, t
 
 Since October 8, 2026, at Brian’s request, the homepage intro, About section, and share image do not present AI as how the projects are made. The intro reads “Apps and projects for photography, reading, good meals, baseball, and everyday tasks.” Product copy may still name AI where it describes what a product does, such as Folio opening files saved from AI chats.
 
-## Homepage index, December 7, 2026
+## Homepage index, December 14, 2026
 
-The numbered list above and the “More projects” card grid describe an earlier homepage. The current homepage is a project index in four collections, with a platform carousel above it; there is no featured card pair and no Spreadsheet Tools strip, so the even-count rule above no longer applies. The filter status line counts every project: **18 projects** since Robot Memos was added. The order inside each collection, as built:
+The homepage opens with Brian’s name and the project keys. Keep the introduction free of personal greetings. Give each project a short, specific tagline followed by a separate line for availability, then the applicable links. The featured keys are Ingest, Decks, Faded Recipes, Nearabout, CodeShot, and Brian Renshaw Media.
+
+The keys and the full directory share **24 projects** in five collections. Platform filters apply to the directory. The numbered order and featured pair above describe a previous homepage.
 
 - **Photography tools:** Ingest, Decks, Smooshed, Walkthrough.
 - **Everyday apps:** Nearabout, Reading Habit, Where Do We Eat, Who’s First?, Robot Health, Faded Recipes, Canceled (coming soon, last).
 - **Productivity:** CodeShot, Folio, Spreadsheet Tools, Valet Notes, Robot Memos (in testing, last).
+- **Personal projects:** Newsletter, Health, and Library are private web apps. Show their addresses as text. Link the public Work & health guide at briandrenshaw.com. Brian Renshaw Media has website and App Store links. Limit White Picket to “Internal platform. iOS app pending.” with no links or screenshots.
 - **Writing:** Lankford Legends, What Did They Read?
 
-Unreleased apps sit last in their collection, after the released ones, with a status label in place of a download button and only a “Learn more” link (`data-status="coming-soon"`, `.release-status`). Canceled reads “Coming soon”; Robot Memos reads “In testing”. The share image `assets/social-projects-v15.png` still shows the older featured-pair layout and does not include Robot Health or Robot Memos; it was not rebuilt for either.
+Unreleased apps sit last in their collection with a status line and only a “Learn more” link. Canceled reads “In development for iPhone and iPad” and Robot Memos reads “In testing for iPhone”. Nearabout is available for iPhone and iPad with Mac coming soon. Valet Notes has a native Mac app. The share image `assets/social-projects-v16.png` shows the featured keys.
 
 ## Homepage presentation — October 16, 2026
 
