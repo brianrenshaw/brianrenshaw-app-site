@@ -1,0 +1,62 @@
+{
+  "version": "1.0.3 (19)",
+  "captured": "2026-12-13",
+  "images": [
+    {
+      "file": "v1-0-3-ipad-stats.webp",
+      "source": "/Users/brianrenshaw/Projects/apps/reading-habit/build/appstore19/shots/ipad/3-stats.png",
+      "width": 2064,
+      "height": 2752,
+      "sha256": "cd4fdb6bd8eb0c11a1757dc437559d01f189084152771ab8e5ff957d9e050af7",
+      "source_sha256": "fc14208694055ec738049ded24d2e5f2dba3e37be16d7a4f8991d0cb916718a1"
+    },
+    {
+      "file": "v1-0-3-phone-journal.webp",
+      "source": "/Users/brianrenshaw/Projects/apps/reading-habit/build/appstore19/shots/phone/1-journal.png",
+      "width": 1206,
+      "height": 2622,
+      "sha256": "af15900bc4c844d4b439863a5291193e1bf59baf768108a623b91a29605a8960",
+      "source_sha256": "ae62e576601b48a80ea68f1af5c539cad46a509d1a6f0b39d2d17c8a9e63f6f3"
+    },
+    {
+      "file": "v1-0-3-phone-book.webp",
+      "source": "/Users/brianrenshaw/Projects/apps/reading-habit/build/appstore19/shots/phone/2-book.png",
+      "width": 1206,
+      "height": 2622,
+      "sha256": "79639fa80b2971688d9aac81756a9952d2901ff5abbe3a641a3d0f55e0bedc1a",
+      "source_sha256": "9fab9653b1350061af1eaa250527f71c67d1b3ab040a44bc1c566522c2b2a13e"
+    },
+    {
+      "file": "v1-0-3-phone-stats.webp",
+      "source": "/Users/brianrenshaw/Projects/apps/reading-habit/build/appstore19/shots/phone/3-stats.png",
+      "width": 1206,
+      "height": 2622,
+      "sha256": "c8b952f15b5352e2658ad75232ea3db05bc425325f5b98214f7eae810bad8f42",
+      "source_sha256": "91d3e4207b07acae5b2cd2de5caa416ba2b43ef58afd668f2e8e4c59dcaf1d3c"
+    },
+    {
+      "file": "v1-0-3-phone-recommendations.webp",
+      "source": "/Users/brianrenshaw/Projects/apps/reading-habit/build/appstore19/shots/phone/4-recommendations.png",
+      "width": 1206,
+      "height": 2622,
+      "sha256": "2074f64e5d3aedad08e3d5453458502676bde6912a6f8b2e3174d8b8c1cdd319",
+      "source_sha256": "ce7fe0ec04240e5e1f599ba57de68ae6adcf0d33b2122d1c4c4fb89d4523ddb1"
+    },
+    {
+      "file": "v1-0-3-phone-library.webp",
+      "source": "/Users/brianrenshaw/Projects/apps/reading-habit/build/appstore19/shots/phone/5-library.png",
+      "width": 1206,
+      "height": 2622,
+      "sha256": "19f925417be7c030feb30a0a7a0db013936e4c55c541dc6ae1e4cba11743c235",
+      "source_sha256": "1573def045ab7967df77d0188fc22666a052f1fb4a273308e9ad9636149505cf"
+    },
+    {
+      "file": "v1-0-3-phone-search.webp",
+      "source": "/Users/brianrenshaw/Projects/apps/reading-habit/build/appstore19/shots/phone/6-search.png",
+      "width": 1206,
+      "height": 2622,
+      "sha256": "1aab394181a2eeeb0910b92e31af250ca2947dcde405aed2c68468b26b3c062b",
+      "source_sha256": "48bd26c2316d385bbc4468311506422cb8bfbd160ede448fd29cc3371d8fa6aa"
+    }
+  ]
+}
