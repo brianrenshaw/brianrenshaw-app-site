@@ -68,7 +68,7 @@ ol.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,m
 .mac-copy{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
 .mac-copy p{max-width:48ch}
 
-.details{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;margin-top:36px}
+.details{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:36px}
 .app-valetnotes .details p{font-size:15px;margin:0}
 .details h3{font-size:17px}
 
