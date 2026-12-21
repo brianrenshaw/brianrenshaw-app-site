@@ -146,7 +146,8 @@
     "steps": [
      "In Settings → Destinations, choose Add a Photo Frame. Select your Aura model and orientation. On Home, the Vertical and Horizontal switch turns a frame that can stand either way.",
      "On Home, tap your frame at the top. Home shows Frame layouts sized for it: Smart Layout first, then Fill Frame, Two Side by Side (Two Stacked on an upright frame), Soft Background, and Thin Border. The usual layouts follow in their own Layouts row, sized for the frame.",
-     "Tap Smart Layout and select the photos you want to prepare together."
+     "Tap Smart Layout and select the photos you want to prepare together.",
+     "If you start with a different frame layout and another suits your photos better, Decks suggests it. Choose Use to switch, or Keep to stay with the layout you picked."
     ],
     "shots": [
      [
@@ -177,7 +178,6 @@
     "steps": [
      "The Layout panel opens on its own after you choose photos. Under Vertical Pairs (Horizontal Pairs on an upright frame), tap two photos to swap them, or drag one onto another. You choose which photos belong together.",
      "Choose White or Black for the pair background. Under Horizontal Photos (Vertical Photos on an upright frame), individual pages start as Fill Frame, which crops the photo a little so there are no bars; check faces and edges. Choose White Border or Black Border to show the whole photo instead. A black border blends into the frame’s own black edge, so the photo looks like part of the frame; a white border or soft background reads as a background behind the photo.",
-     "If your photos suit another frame layout better, Layout suggests it. Choose Use to switch, or Keep to stay with Smart Layout.",
      "Tap Create and review the crop on each page in the editor. You can continue editing the result."
     ],
     "shots": [
@@ -305,16 +305,16 @@
     "heading": "Open the builder",
     "steps": [
      "On Home, click Build Your Own at the end of Smart layouts. Or click Templates in the sidebar (⌘3), then New Smart Layout.",
-     "To change one you saved, Control-click it in Templates and choose Edit Smart Layout."
+     "To change one you saved, Control-click it in Templates and choose Edit Smart Layout. Your changes keep its page shape."
     ]
    },
    {
     "heading": "Set the rules and look",
     "steps": [
-     "Page chooses the page shape from your destinations.",
+     "For a new smart layout, Page chooses the page shape from your destinations.",
      "Under Photos, the photos shaped like the page get their own page. Choose how the others share a page: Stacked, 2; Stacked, 3; Side by Side, 2; Side by Side, 3; or Grid of 4. Square photos get their own page. Only if taken within 10 minutes limits sharing to photos taken close together.",
      "Under Look, choose a Background and Border. Use for New Photos makes this smart layout your New Project Template.",
-     "Turn on Camera Details and choose which details show. Smart layout pages share and save on your free exports. With Camera Details on, those pages need Pro or the free trial."
+     "Turn on Camera Details and choose which details show. For a saved smart layout, choose the details later in the editor’s Camera tool. Smart layout pages share and save on your free exports. With Camera Details on, those pages need Pro or the free trial."
     ]
    },
    {
