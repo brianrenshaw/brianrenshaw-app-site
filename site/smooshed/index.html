@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Smooshed | Free JPEG compressor for Mac</title>
-<meta name="description" content="Smooshed is a free Mac app that makes JPEGs about half the size at their original dimensions, keeps their metadata, and works from Finder and Lightroom Classic.">
+<meta name="description" content="Smooshed is a free Mac app that makes JPEGs about half the size at their original dimensions and works from Finder and Lightroom Classic.">
 <link rel="canonical" href="https://brianrenshaw.app/smooshed/">
 <meta property="og:title" content="Smooshed for Mac">
-<meta property="og:description" content="Free JPEG compression for Mac. Smaller copies at full size, with metadata intact.">
+<meta property="og:description" content="Smooshed is a free Mac app that makes JPEGs about half the size without changing their dimensions.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://brianrenshaw.app/smooshed/">
 <meta property="og:image" content="https://brianrenshaw.app/smooshed/assets/window.webp">
@@ -32,18 +32,19 @@
   <button type="button" class="replay" aria-label="Replay the rock pressing the photos" title="Replay animation" hidden>↻</button>
 </figure>
 <div class="intro"><p class="lead">Smaller JPEGs on your Mac.</p>
-<p>Drop in photos or a folder. Smooshed saves copies about half the size, at their original dimensions, with their metadata intact. Your originals stay as they are.</p>
+<p>Drop photos or a folder into the Smooshed window to save copies about half the size and keep your originals. If you drop photos on the Dock icon or use Finder’s <strong>Open With</strong>, Smooshed replaces the originals with compressed files.</p>
 <a class="jump" href="/smooshed/releases/Smooshed-1.0.2.dmg" download>Download for Mac</a>
 <p class="compatibility">Free · Apple silicon · macOS 27 or later</p></div>
 </div></div></div>
 <section id="what-it-does" class="wrap detail" aria-labelledby="does-heading">
 <h2 id="does-heading">What Smooshed does</h2>
-<p class="summary">Smooshed makes JPEG files smaller so shoots take less space and upload faster. It writes new copies at the original dimensions and leaves the originals alone.</p>
+<p class="summary">Smooshed makes JPEG files smaller without changing their dimensions, so shoots take less space and upload faster.</p>
 <ul class="features">
 <li><h3>Drop photos or a whole folder</h3><p>Drag JPEGs or folders into the window, or press ⌘O. A dropped folder keeps its name and subfolders in the copy.</p></li>
 <li><h3>About half the size</h3><p>The automatic Compact setting picks the compression for each photo. On 1,147 photos from real shoots, the batch went from 13.37 GB to 5.78 GB.</p></li>
 <li><h3>Recompresses, doesn’t re-encode</h3><p>Smooshed works on the JPEG data already in the file instead of decoding to pixels and saving again, so it adds no extra generation loss.</p></li>
-<li><h3>Keeps your metadata</h3><p>Orientation, EXIF, XMP, IPTC, and color profiles carry over byte for byte. The one exception is a C2PA content credential: it signs the original file, so it would no longer check out and Smooshed removes it. What the credential said about how the photo was made, such as generative AI, is written to the XMP instead.</p></li>
+<li><h3>What happens to metadata</h3><p>Orientation, EXIF, XMP, IPTC, and color profiles carry over. If all the extra images in a JPEG are embedded camera previews, Compact removes them and their MPF index.</p>
+<p>Smooshed removes C2PA content credentials because they no longer verify after compression. It copies a source declaration, such as a generative AI disclosure, to XMP only if it recognizes the declaration. If the existing XMP is unreadable, has no room, or lists a different source, the declaration won’t transfer.</p></li>
 <li><h3>Won’t compress twice</h3><p>Photos already processed by Smooshed or JPEGmini are only repacked losslessly, so running a batch again doesn’t stack quality loss.</p></li>
 <li><h3>Works from Lightroom and Finder</h3><p>Set Smooshed as Lightroom Classic’s <strong>After Export</strong> app, or use Finder’s <strong>Open With</strong>, and photos are compressed where they are.</p></li>
 </ul>
