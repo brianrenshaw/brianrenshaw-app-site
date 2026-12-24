@@ -82,7 +82,7 @@ The Mobbin-informed homepage retains “Apps and tools by Brian Renshaw.” and 
 
 **Headline:** Choose who goes first. Get on with the game.
 
-**Supporting copy:** Fingers down, tap to join, or flick a pinball. Pick your first player fairly, with room for up to 50 people and seventeen illustrated worlds to suit your game night.
+**Supporting copy:** Fingers down, tap to join, or flick a pinball. Pick your first player fairly, with room for up to 50 people and 23 illustrated backgrounds to suit your game night.
 
 **Priority:** Choose the first player quickly and fairly. Include the whole group: Chooser for two to five fingers, Tap In for up to 50 people, Pinball for two to twelve seats.
 
