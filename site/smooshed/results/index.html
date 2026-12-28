@@ -35,8 +35,8 @@
 </div></section>
 <section id="benchmark" class="wrap detail" aria-labelledby="bench-heading">
 <h2 id="bench-heading">100 public test photos</h2>
-<p class="summary">On a public image set anyone can download, Smooshed cut the batch from 108.41 MB to 62.96 MB. JPEGmini Pro finished at 62.00 MB. All four tools landed close together on image score.</p>
-<table><caption>100 public JPEGs · 108.41 MB before compression</caption>
+<p class="summary">For this test, 100 PNG images from DIV2K were first saved as JPEGs. The CSV’s <code>input_prep</code> column lists the quality and chroma subsampling settings for each image. Smooshed cut the batch from 108.41 MB to 62.96 MB. JPEGmini Pro finished at 62.00 MB. All four tools landed close together on image score.</p>
+<table><caption>100 JPEGs · 108.41 MB before compression</caption>
 <thead><tr><th scope="col">Compressor</th><th scope="col" class="output">Output size</th><th scope="col" class="numeric">Space saved</th><th scope="col" class="numeric">Image score</th></tr></thead>
 <tbody>
 <tr class="ours"><th scope="row">Smooshed</th><td>62.96 MB<span class="bar" aria-hidden="true" style="--w:58.07%"></span></td><td class="numeric">41.9%</td><td class="numeric">80.9</td></tr>
@@ -51,7 +51,7 @@
 <div><p>Every tool got the same photos, and every output kept the original dimensions. Smooshed used its automatic setting. MozJPEG and libjpeg-turbo were run at quality 85, a common choice for photos.</p>
 <p>The image score is SSIMULACRA2, an automated measure of how closely a compressed photo matches the original. The tables show the median photo’s score.</p>
 <p>Smooshed’s automatic setting was tuned on many of these photos, so new work may land a little further from JPEGmini Pro’s sizes.</p>
-<p class="small">Per-photo measurements: <a href="../assets/workflow-1147-results.csv" download>1,147 real photos (CSV)</a> · <a href="../assets/div2k-results.csv" download>100 public photos (CSV)</a> · <a href="https://data.vision.ee.ethz.ch/cvl/DIV2K/">public image set</a></p></div>
+<p class="small">Per-photo measurements: <a href="../assets/workflow-1147-results.csv" download>1,147 real photos (CSV)</a> · <a href="../assets/div2k-results.csv" download>100 DIV2K photos (CSV)</a> · <a href="https://data.vision.ee.ethz.ch/cvl/DIV2K/">DIV2K source images</a></p></div>
 </div></section>
 </main>
 <footer><div class="wrap"><a href="/smooshed/">Back to Smooshed</a><a href="mailto:contact@brianrenshaw.app">Contact</a><a href="/smooshed/privacy/">Privacy</a><a href="/">All projects</a></div></footer>
