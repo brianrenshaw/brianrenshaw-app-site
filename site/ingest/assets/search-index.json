@@ -667,7 +667,7 @@
     "title": "GPS and descriptive locations",
     "url": "/ingest/guide/location/",
     "page": "Guide",
-    "keywords": " Map coordinates and descriptive place names serve different purposes. In Metadata Assist, type  ;loc , choose  Map Location , and press Return. Search through Apple Maps, choose a result, and review its pin before applying GPS coordinates.  Descriptive IPTC fields such as city, state, country, and the place shown in the photo are separate. Enter and review those fields when you want searchable place text. Saving place names alone does not change GPS. A saved location makes a place reusable; saving it does not itself edit photographs.  For files and folders, the separate job Location command i",
+    "keywords": " Map coordinates and descriptive place names serve different purposes. For files and folders, select photos and press  ⌘L  to open place search in Metadata Assist. Search through Apple Maps, choose a result, and review its pin. Choosing a place also fills in the IPTC location fields available for it, such as street, city, state, and country. Review the pin, the fields, and the selected photos before applying.  Descriptive IPTC fields are separate from the GPS pin. Edit them when you want different searchable place text. Saving place names alone does not change GPS. A saved location makes a pla",
     "hint": "Guide"
   },
   {
