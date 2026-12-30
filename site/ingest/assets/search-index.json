@@ -80,7 +80,7 @@
     "title": "Selecting and filtering",
     "url": "/ingest/shortcuts/select/",
     "page": "Shortcuts",
-    "keywords": " \n \n   Keys  Command   \n \n   ⌘A   Select all  \n   ⌘D   Deselect all  \n   ⇧⌘I   Invert the selection  \n   ⌘T   Select everything tagged  \n   ⇧⌘T   Show only what is tagged  \n   ⇧⌘1  …  ⇧⌘5   Show only photographs rated that many stars or more  \n   ⇧⌘0   Clear the star filter  \n   ⌘F   Put the cursor in the filter field  \n   ⌥Tab   ⌥⇧Tab   Next and previous split  \n   ⇧⌘S   Save the current filter as a split  \n \n \n \n Click to start a new selection,  ⌘  click to add or remove one,  ⇧  click to add an anchor-to-click range while preserving earlier selections.  ⌘  with an arrow key moves the focus ",
+    "keywords": " \n \n   Keys  Command   \n \n   ⌘A   Select all  \n   ⌘D   Deselect all  \n   ⇧⌘O   Invert the selection  \n   ⌘T   Select everything tagged  \n   ⇧⌘T   Show only what is tagged  \n   ⇧⌘1  …  ⇧⌘5   Show only photographs rated that many stars or more  \n   ⇧⌘0   Clear the star filter  \n   ⌘F   Put the cursor in the filter field  \n   ⌥Tab   ⌥⇧Tab   Next and previous split  \n   ⇧⌘S   Save the current filter as a split  \n \n \n \n Click to start a new selection,  ⌘  click to add or remove one,  ⇧  click to add an anchor-to-click range while preserving earlier selections.  ⌘  with an arrow key moves the focus ",
     "hint": "Keyboard shortcuts"
   },
   {
@@ -128,7 +128,7 @@
     "title": "Apple Photos",
     "url": "/ingest/shortcuts/apple-photos/",
     "page": "Shortcuts",
-    "keywords": " These commands apply while browsing Apple Photos. File commands elsewhere in this reference apply to the file browser. Single-letter shortcuts pause while you type. \n    Key  Action in Photos    \n   G   Add selection to albums  \n   R  /  ⇧R   Mark Reviewed / reverse the review advance preference for this press  \n   H   Toggle native favorite  \n   M   Review Photos metadata edits  \n   T   Toggle local Ingest tag  \n   0 – 5   Clear or set stars; native on macOS 27, local on earlier versions  \n   Space   Toggle preview  \n  Arrow keys /  ⇧  + arrows  Move through photos / extend selection  \n   ⌥⌘",
+    "keywords": " These commands apply while browsing Apple Photos. File commands elsewhere in this reference apply to the file browser. Single-letter shortcuts pause while you type. \n    Key  Action in Photos    \n   G   Add selection to albums  \n   R  /  ⇧R   Mark Reviewed / reverse the review advance preference for this press  \n   H   Toggle native favorite  \n  no default key  Review Photos metadata edits: choose  Metadata → Edit Photos Metadata…  or find it in the Command Palette ( ⌘K )  \n   T   Toggle local Ingest tag  \n   0 – 5   Clear or set stars; native on macOS 27, local on earlier versions  \n   Space",
     "hint": "Keyboard shortcuts"
   },
   {
@@ -667,7 +667,7 @@
     "title": "GPS and descriptive locations",
     "url": "/ingest/guide/location/",
     "page": "Guide",
-    "keywords": " Map coordinates and descriptive place names serve different purposes. In Metadata Assist, type  ;loc , choose  Map Location , and press Return. Search through Apple Maps, choose a result, and review its pin before applying GPS coordinates.  Descriptive IPTC fields such as city, state, country, and the place shown in the photo are separate. Enter and review those fields when you want searchable place text. Saving place names alone does not change GPS. A saved location makes a place reusable; saving it does not itself edit photographs.  For files and folders, the separate job Location command i",
+    "keywords": " Map coordinates and descriptive place names serve different purposes. For files and folders, select photos and press  ⌘L  to open place search in Metadata Assist. Search through Apple Maps, choose a result, and review its pin. Choosing a place also fills in the IPTC location fields available for it, such as street, city, state, and country. Review the pin, the fields, and the selected photos before applying.  Descriptive IPTC fields are separate from the GPS pin. Edit them when you want different searchable place text. Saving place names alone does not change GPS. A saved location makes a pla",
     "hint": "Guide"
   },
   {
