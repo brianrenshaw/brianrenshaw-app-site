@@ -2,7 +2,7 @@
 
 Icon: `chooser-web-app/ios/App/App/AppIcon.icon`, exported using Icon Composer.
 
-Screenshots refreshed December 30, 2026 from the native version 1.7 (27) capture set in the app repository (`whos-first`, formerly `chooser-web-app`), captured on iOS 27.3 simulators the day 1.7 was submitted for review. Source directory: `app-store-assets/screenshots/`.
+Screenshots refreshed December 30, 2026 from the native version 1.7 (27) capture set in the app repository (`whos-first`, formerly `chooser-web-app`), captured on iOS 27.3 simulators the day 1.7 was submitted for review. Source directory: `app-store-assets/screenshots/`. The Backgrounds gallery image was retaken January 1, 2027 from version 1.8 (28), on the same iPhone simulator.
 
 Device frames are Apple’s, made with frames-cli (`frames frame`): iPhone 18 Pro Max in Black, iPhone Duo Inner Landscape and Outer Portrait in Night Sky.
 
